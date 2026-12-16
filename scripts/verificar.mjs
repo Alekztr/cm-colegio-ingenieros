@@ -32,6 +32,7 @@ if (!existsSync(envFile)) {
 const env = readFileSync(envFile, 'utf8');
 const valor = (k) => process.env[k] || (env.match(new RegExp(`^\\s*${k}\\s*=\\s*(.+?)\\s*$`, 'm')) || [])[1];
 valor('UPLOADPOST_API_KEY') ? ok('UPLOADPOST_API_KEY definida') : mal('Falta UPLOADPOST_API_KEY en .env', 'Cópiala desde el panel de Upload-Post (API Keys)');
+valor('RESPALDO_DIR') ? ok(`Respaldo en la nube: ${valor('RESPALDO_DIR')}`) : aviso('RESPALDO_DIR vacío: define una carpeta de OneDrive o Google Drive del Zonal para respaldar la auditoría y los planes.');
 valor('APROBADOR') ? ok('APROBADOR definido') : aviso('APROBADOR vacío: cada aprobación deberá indicar --por "Nombre".');
 
 if (valor('UPLOADPOST_API_KEY')) {

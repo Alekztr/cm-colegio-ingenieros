@@ -15,7 +15,7 @@ Cuenta piloto: [@colegioingenieros_cqbo](https://www.instagram.com/colegioingeni
 | 10 historias con imagen | Publicadas automáticamente por API |
 | Control de calidad | Textos, hashtags, cifras y diseño revisados por código, sin costo de IA |
 | Revisión de marca y datos | Un agente independiente que puede bloquear un post |
-| Aprobación | Carpeta `para-aprobar/` → `aprobados/`, con registro de quién aprobó |
+| Aprobación en dos niveles | Lo atemporal se aprueba en lote; lo sensible requiere dos personas; los temas restringidos se bloquean |
 | Respaldo | Banco de piezas ya aprobadas para cubrir días sin respuesta |
 | Métricas | Seguidores, alcance e interacción por API, guardados en CSV |
 
@@ -47,7 +47,7 @@ Quien crea no aprueba y quien publica no edita. Las definiciones están en `.cla
 - [Claude Code](https://claude.com/claude-code) con una suscripción de Claude
 - Cuenta de [Upload-Post](https://upload-post.com) con las redes conectadas (Instagram de tipo Empresa)
 
-Costo fijo estimado: ~$34.000 CLP al mes con Upload-Post en pago anual, o ~$42.000 CLP con pago mensual (Claude US$20 + Upload-Post US$16 o US$24).
+Costo fijo estimado: ~$40.700 CLP al mes con IVA y Upload-Post en pago anual, o ~$49.800 CLP con pago mensual (Claude US$20 + Upload-Post US$16 o US$24, más 19% de IVA a servicios digitales).
 
 ## Instalación
 
@@ -120,7 +120,8 @@ presentacion/             diagrama de flujo y material de presentación
 
 - Solo se usan datos de `marca/hechos-verificados.md` o de fuentes públicas confiables con su enlace.
 - No se usan fotos de personas sin que el Zonal las entregue y queden registradas.
-- Cada aprobación, rechazo y programación queda en `aprobaciones.log`.
+- Los temas de `marca/temas-restringidos.md` se bloquean o exigen doble revisión, por código.
+- Cada aprobación, rechazo y programación queda en `aprobaciones.log`, y se respalda sola en la carpeta de la nube indicada en `RESPALDO_DIR` (`npm run respaldo`).
 - Las claves viven solo en `.env`.
 
 ## Licencia y autoría

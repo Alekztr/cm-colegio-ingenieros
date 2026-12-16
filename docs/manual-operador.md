@@ -21,13 +21,13 @@ Listo. Si algo falla, escribe en el chat lo que viste; Claude lo diagnostica.
 
 Escribe `/colegio ayuda` para ver la lista. Los más usados: `/colegio estado`, `/colegio semana`, `/colegio aprobar`, `/colegio programar`, `/colegio comentarios` y `/colegio reporte`. Si falta información, Claude te preguntará antes de actuar.
 
-## 3. Rutina semanal (~45 minutos en total)
+## 3. Rutina semanal (~1 hora en total)
 
 | Día | Qué haces | Qué escribes en Claude | Tiempo |
 |---|---|---|---|
 | Lunes, antes de las 12:00 | Envías fotos y datos de eventos de la semana | `estas son las fotos del evento X` (arrástralas al chat) | 10 min |
 | Lunes | Pides el contenido de la semana siguiente | `/colegio semana` | 5 min |
-| Lunes a jueves | Revisas la carpeta **para-aprobar** | `/colegio aprobar` | 15–20 min |
+| Lunes a jueves | Revisas la carpeta **para-aprobar** | `/colegio aprobar` | 30 min |
 | Después de aprobar | Programas | `/colegio programar` | 2 min |
 | Martes, jueves y sábado | Pegas comentarios y mensajes recibidos | `/colegio comentarios` | 5 min |
 | Cada lunes | Informe de la semana | `/colegio reporte` | 10 min |
@@ -40,6 +40,13 @@ Cada publicación queda en una carpeta dentro de `para-aprobar/`, con sus imáge
 - **Para pedir cambios:** di qué cambiar. Claude corrige, vuelve a diseñar y te lo muestra otra vez.
 - **Para rechazar:** `rechaza el post del viernes 20:00`.
 
+Cada `texto.txt` dice su **nivel de revisión**:
+- **Rápida:** contenido atemporal, efemérides y trivias. Se puede aprobar en lote (`apruebo todo`, `apruebo el martes`).
+- **Doble revisión:** emergencias, proyectos en discusión, crisis hídrica, autoridades o postura del Colegio. Necesita la aprobación de **dos personas distintas** (por ejemplo, Presidente y Secretario), nombrando el post. No entra en un "apruebo todo".
+- **Bloqueado:** política partidista, juicios abiertos, tragedias recientes o declaraciones no firmadas por el Consejo. No se puede aprobar; pide a Claude que lo reescriba.
+
+La lista de temas está en `marca/temas-restringidos.md` y la directiva puede editarla.
+
 Cada decisión queda registrada con tu nombre y la hora en `aprobaciones.log`.
 
 > Nada se publica sin tu aprobación. Si no alcanzas a revisar, desde el domingo a las 18:00 se usan piezas del banco de reserva, que ya fueron aprobadas antes.
@@ -51,6 +58,7 @@ Las historias se publican solas a las 08:00 (y a las 18:00 los martes, jueves y 
 ## 6. Qué no hacer
 
 - No compartas el archivo `.env` ni pegues claves en el chat.
+- Configura el respaldo: en `.env`, `RESPALDO_DIR` debe apuntar a una carpeta del OneDrive o Google Drive institucional del Zonal. Así, si el computador falla, no se pierde el registro de aprobaciones ni los planes.
 - No subas fotos de personas sin su autorización. Si entregas una foto, quedas registrado como responsable de ella.
 - No publiques datos que no estén confirmados. Si Claude marca algo como "pendiente de confirmar", averígualo antes de aprobar.
 

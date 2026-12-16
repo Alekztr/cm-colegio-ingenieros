@@ -8,6 +8,7 @@
 //    invaden la zona de stickers de las historias (1250–1700 px).
 // 2. Textos: largo del caption, hashtags (8–15, al menos 3 locales, sin repetir el set del post anterior),
 //    emojis (máx. 3), signos ¿? ¡!, llamado a la acción, texto alternativo y versión por red.
+// 3b. Temas: bloquea los restringidos y marca los que requieren doble revisión (marca/temas-restringidos.md).
 // 3. Datos: toda cifra relevante (≥ 11, %, $) debe aparecer en marca/hechos-verificados.md.
 // 4. Hojas de contacto: contenido/<semana>/hojas/hoja-<n>.png con todas las piezas en miniatura,
 //    para que un agente revise la semana mirando 2 o 3 imágenes en vez de 60.
@@ -17,6 +18,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node
 import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { abrirNavegador } from './navegador.mjs';
+import { clasificar } from './sensibles.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -127,6 +129,13 @@ for (const p of posts) {
     if (!relevante || /^20\d\d$/.test(c.replace(/\D/g, '')) && Math.abs(n - new Date().getFullYear()) <= 1) continue;
     if (!hechos.includes(c.replace(/[$.\s]/g, '').replace('%', ''))) A(p.id, `la cifra "${c}" no aparece en hechos-verificados.md`);
   }
+}
+
+// ---------- 3b. Temas restringidos y sensibles (marca/temas-restringidos.md) ----------
+for (const p of posts) {
+  const c = clasificar(p);
+  if (c.nivel === 'bloqueado') E(p.id, `tema restringido, no se puede aprobar: ${c.motivos.join('; ')}`);
+  else if (c.nivel === 'doble') A(p.id, `requiere doble revisión (dos personas): ${c.motivos.join('; ')}`);
 }
 
 // ---------- 4. Hojas de contacto ----------

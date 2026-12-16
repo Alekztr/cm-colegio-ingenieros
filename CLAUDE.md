@@ -36,6 +36,7 @@ Ciclo semanal: Métricas → Investigación → Planificación → Material → 
 2. **Diseñar** y renderizar: skill `disenar-post`. Corre `node scripts/render.mjs contenido/<semana>/plan.json`.
 3. **Revisar por código**: `node scripts/revisar.mjs contenido/<semana>/plan.json` (textos que se salen, hashtags, cifras sin fuente, etc.) y `node scripts/grilla.mjs` (cómo queda el perfil). Mira con Read solo las hojas de contacto y los slides marcados, nunca las 60 imágenes una por una.
 4. **Pedir aprobación al usuario.** Corre `node scripts/carpetas.mjs sync`: cada post queda en **`para-aprobar/<id> - <tema>/`** (imágenes `01.jpg…` + `texto.txt` con caption, hashtags y hora). También está la vista general en `contenido/<semana>/preview.html`. **Nunca programes sin un "sí" explícito**: los términos de Socialync exigen que una persona apruebe el contenido generado con IA.
+   - **Aprobación en dos niveles** (`scripts/sensibles.mjs` + `marca/temas-restringidos.md`): lo atemporal se aprueba en lote (`todos` o una fecha); lo de coyuntura, emergencias, proyectos en discusión o postura gremial requiere **doble revisión** (dos personas distintas, nombrando el post por su id); los temas restringidos (política partidista, juicios abiertos, tragedias recientes, pronunciamientos no firmados por el Consejo) quedan **bloqueados**. Si un tema es sensible y el script no lo detecta, marca `"revision": "doble"` en el post.
    - Si el usuario aprueba en el chat: `node scripts/carpetas.mjs aprobar <id…|AAAA-MM-DD|todos> --por "Nombre"`. Cada aprobación, rechazo y programación queda en `aprobaciones.log` (sin `--por` usa `APROBADOR` de `.env`). Esto mueve la carpeta a **`aprobados/`**.
    - Si el usuario mueve a mano una carpeta de `para-aprobar/` a `aprobados/`, eso cuenta como aprobación (se detecta en el próximo `sync` o `programar`). Si la devuelve, vuelve a borrador.
    - Si pide cambios: corrige `plan.json`, vuelve a renderizar con `--id` y corre `sync`.
@@ -50,7 +51,7 @@ Ciclo semanal: Métricas → Investigación → Planificación → Material → 
 - Límite de Socialync: 10 posts por día por perfil y 60 requests por minuto.
 
 ## Redes
-Primera versión: **Instagram, Facebook, LinkedIn y TikTok** (decisión del 2026-12-15; YouTube queda fuera). La cuenta de Instagram es de tipo **Empresa**. Las suscripciones las paga el Colegio; presupuesto fijo ~$40.000 CLP al mes.
+Primera versión: **Instagram, Facebook, LinkedIn y TikTok** (decisión del 2026-12-15; YouTube queda fuera). La cuenta de Instagram es de tipo **Empresa**. Las suscripciones las paga el Colegio: ~$40.700 CLP al mes con IVA (19%) en plan anual de Upload-Post, o ~$49.800 en plan mensual (Claude US$20 + Upload-Post US$16 o US$24, más IVA). Pago con tarjeta corporativa del Zonal o reembolso contra factura.
 
 **Plataforma de publicación**: Socialync no publica historias por API (revisado el 2026-12-15), y la API oficial de Meta es demasiado compleja para una cuenta pequeña. Se va a probar **Upload-Post** (historias por API con `media_type=STORIES` en Instagram y Facebook, páginas de LinkedIn y fotos en TikTok; US$24 al mes o US$16 con pago anual; plan gratis para la prueba). Alternativa: Zernio. Estado al 2026-12-15: key válida (plan gratis, 10 envíos al mes), Instagram conectado y métricas funcionando; **historia de Instagram publicada por API con éxito** (2026-12-15, `media_type=STORIES`, apareció en el perfil en menos de 1 minuto). Falta conectar Facebook, LinkedIn y TikTok. Cliente: `scripts/uploadpost.mjs` (`cuenta`, `metricas`, `listar`, `programar`, `cancelar`). Leer métricas no gasta envíos. Hasta confirmar la prueba, `socialync.mjs` sigue disponible para el feed.
 
@@ -68,7 +69,7 @@ La persona responsable no tiene que estar disponible todos los días. Calendario
 | Cuándo | Qué entrega | Tiempo | Si no responde |
 |---|---|---|---|
 | Lunes (antes de las 12:00) | Fotos y datos de eventos de la semana (lista del Agente de Material) | 10 min | Se usan piezas sin foto y temas atemporales |
-| Lunes a jueves | Aprobación del lote de la semana siguiente | 15–20 min | Recordatorio el miércoles; desde el domingo 18:00 se cubren los horarios con el banco de reserva |
+| Lunes a jueves | Aprobación del lote de la semana siguiente (rápidas en lote; doble revisión aparte) | 30 min | Recordatorio el miércoles; desde el domingo 18:00 se cubren los horarios con el banco de reserva |
 | Martes, jueves y sábado | Comentarios y mensajes para el Agente de Comunidad (pegar o captura) | 5 min | Se acumulan para la siguiente vez; nada se responde solo |
 | Primer lunes del mes | Cifras del panel de Instagram y nuevos colegiados | 10 min | El informe sale con lo que entrega la API y marca "sin dato" |
 
@@ -115,6 +116,7 @@ README.md, LICENSE             presentación del repositorio y licencia de uso n
 docs/manual-operador.md        guía para la persona que opera, sin conocimientos técnicos
 .env                           SOCIALYNC_API_KEY (secreto: nunca lo muestres ni lo subas a ningún lado)
 marca/hechos-verificados.md    datos confirmados del Colegio y del Zonal
+marca/temas-restringidos.md    temas bloqueados y temas que requieren doble revisión (editable por la directiva)
 marca/logos/                   logos oficiales (SVG/PNG) + guía del equipo de marketing
 marca/fotos/                   fotos reales entregadas por el Colegio
 scripts/templates.mjs          plantillas visuales (portada, mito, dato, lista, cifra, evento, cita, pregunta, cierre, foto, versus, pasos, check, split, grilla, sticker)
@@ -122,6 +124,8 @@ scripts/templates.mjs          plantillas visuales (portada, mito, dato, lista, 
 scripts/render.mjs             plan.json -> JPG (Chrome o Edge vía puppeteer-core) + preview.html
 scripts/navegador.mjs          busca Chrome/Edge (Windows, macOS, Linux) y hace capturas y PDF
 scripts/verificar.mjs          revisa la instalación (npm run verificar)
+scripts/sensibles.mjs          clasifica cada post: rápida, doble revisión o bloqueado
+scripts/respaldo.mjs           copia auditoría, planes, reserva, métricas y fotos a RESPALDO_DIR (OneDrive/Drive del Zonal); corre solo tras aprobar y programar
 scripts/uploadpost.mjs         cliente de Upload-Post: cuenta, metricas, listar, programar [--hasta], cancelar
 scripts/archivo/               scripts antiguos (Meta, Socialync historias, planes por semana); no se usan
 scripts/carpetas.mjs           sincroniza para-aprobar/ y aprobados/ con los plan.json (sync, aprobar, rechazar)

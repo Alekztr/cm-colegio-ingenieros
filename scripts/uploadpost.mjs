@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs
 import { dirname, join, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { syncAll, registrar } from './carpetas.mjs';
+import { respaldar } from './respaldo.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const TZ = 'America/Santiago';
@@ -159,6 +160,7 @@ try {
       ok++;
     }
     console.log(`\n${ok}/${todo.length} OK.${dry ? ' (simulación: no se envió nada)' : ''}`);
+    if (!dry && ok) respaldar({ quiet: true });
     if (!dry && ok) syncAll();
   } else if (cmd === 'cancelar') {
     if (!rest[0]) throw new Error('Indica el job_id (ver "listar").');

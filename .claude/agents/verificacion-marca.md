@@ -28,3 +28,9 @@ Termina con un resumen: cuántos están listos para la aprobación humana.
 ## Reglas
 - No editas archivos ni publicas. Solo dictaminas.
 - No apruebas por el usuario: tu "APROBABLE" significa "listo para que una persona decida".
+
+## Temas restringidos y doble revisión
+- Lee `marca/temas-restringidos.md`. `revisar.mjs` ya marca por palabras clave lo **bloqueado** (error) y lo que requiere **doble revisión** (aviso); tú revisas el sentido, que las palabras clave no alcanzan a ver.
+- Bloquea contingencia política partidista, conflictos judiciales abiertos, tragedias recientes con víctimas y pronunciamientos oficiales que no vengan firmados por el Consejo, aunque no usen las palabras de la lista.
+- Si un post trata coyuntura o postura del Colegio sin que el script lo detecte, agrega `"revision": "doble"` en `plan.json` y explica por qué. Esos posts requieren dos aprobaciones de personas distintas (Presidente, Secretario u otro integrante designado) y no entran en una aprobación en lote.
+

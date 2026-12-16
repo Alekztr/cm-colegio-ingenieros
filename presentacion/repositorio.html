@@ -38,6 +38,7 @@ td:first-child { font-weight: 600; color: #0A2342; white-space: nowrap; }
 code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; background: #eef1f6; padding: .3mm 1.4mm; border-radius: 1mm; color: #0A2342; }
 .steps { counter-reset: s; list-style: none; }
 .steps li { counter-increment: s; position: relative; padding-left: 11mm; margin-bottom: 3.6mm; }
+.navy .steps li::before { background: #9CC3EA; color: #0A2342; }
 .steps li::before { content: counter(s); position: absolute; left: 0; top: -.3mm; width: 7mm; height: 7mm; border-radius: 50%; background: #0A2342; color: #fff; font-weight: 700; font-size: 9pt; display: grid; place-items: center; }
 .pill { display: inline-block; font-size: 7.5pt; font-weight: 700; letter-spacing: .6pt; text-transform: uppercase; padding: .8mm 2.4mm; border-radius: 10mm; }
 .p-ia { background: #e6eef9; color: #1E5EB8; } .p-code { background: #e5f3eb; color: #2F8F5B; } .p-h { background: #fbf0dc; color: #8a5a12; }
@@ -80,25 +81,25 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
 <!-- 3. Resultados -->
 <section>
   <div class="bar"></div>
-  <div class="kicker">Primeros resultados</div>
-  <h2>En su primera semana de operación, el sistema ya mostró crecimiento orgánico</h2>
-  <div class="cols c4" style="margin-top:6mm">
-    <div class="card"><div class="num">~20</div><div class="lbl">nuevos seguidores atribuibles al contenido publicado, sin contar los que llegaron por la difusión en WhatsApp y correo</div></div>
-    <div class="card"><div class="num">4.557</div><div class="lbl">vistas del contenido en los últimos 30 días</div></div>
-    <div class="card"><div class="num">835</div><div class="lbl">cuentas alcanzadas en los últimos 30 días</div></div>
-    <div class="card"><div class="num">3<small>/día</small></div><div class="lbl">publicaciones de feed, más historias diarias, de forma constante</div></div>
+  <div class="kicker">Primeros resultados · semana 1 del sistema (8 al 15 de diciembre)</div>
+  <h2>En su primera semana, los seguidores atribuibles al contenido crecieron cerca de 60%</h2>
+  <div class="cols c4" style="margin-top:4mm">
+    <div class="card"><div class="num">+60<small>%</small></div><div class="lbl">seguidores atribuibles al contenido: de 31 a ~50 en 7 días</div></div>
+    <div class="card"><div class="num">59</div><div class="lbl">seguidores totales al 15 de diciembre (+28); unos 11 llegaron por la difusión en WhatsApp y correo</div></div>
+    <div class="card"><div class="num">25</div><div class="lbl">publicaciones en la semana 1, sin ningún día sin contenido</div></div>
+    <div class="card"><div class="num">21<small>+10</small></div><div class="lbl">cadencia semanal objetivo: 21 publicaciones de feed y 10 historias</div></div>
   </div>
-  <div class="cols c2" style="margin-top:8mm;gap:10mm">
+  <div class="cols c2" style="margin-top:6mm;gap:10mm">
     <ul class="check">
       <li><b>Historias automáticas comprobadas:</b> el 15 de diciembre se publicó una historia en Instagram por API, sin intervención manual.</li>
-      <li><b>Programación real:</b> feed e historias de los días siguientes quedaron agendados desde el propio sistema.</li>
+      <li><b>Cero publicaciones sin aprobación:</b> cada decisión queda registrada con nombre, fecha y hora.</li>
     </ul>
     <ul class="check">
-      <li><b>Cero publicaciones sin aprobación:</b> cada decisión queda registrada con nombre, fecha y hora.</li>
-      <li><b>Métricas por API:</b> seguidores, alcance e interacción se leen y guardan sin costo adicional.</li>
+      <li><b>Medición por publicación:</b> alcance, interacción y seguidores ganados de cada post, leídos por API.</li>
+      <li><b>Contexto de la cuenta:</b> Instagram informa 4.557 vistas y 835 cuentas alcanzadas en su ventana de 30 días, que incluye el periodo anterior al sistema.</li>
     </ul>
   </div>
-  <div class="foot"><span>Fuente: estadísticas de Instagram vía Upload-Post, 15/12/2026</span><span>3</span></div>
+  <div class="foot"><span>Fuente: estadísticas de Instagram vía Upload-Post · seguidores medidos el 8 y el 15 de diciembre de 2026</span><span>3</span></div>
 </section>
 
 <!-- 4. Muestras -->
@@ -147,15 +148,22 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
   <div class="kicker">Control y gobernanza</div>
   <h2>La institución decide qué se publica. El sistema solo propone</h2>
   <div class="cols c3">
-    <div class="card"><span class="pill p-h">Persona</span><h3 style="margin-top:3mm">Aprobación obligatoria</h3><p>Cada pieza espera en una carpeta para aprobar. Sin un "sí" explícito no se programa. Cada aprobación, rechazo y publicación queda en un registro de auditoría con nombre y hora.</p></div>
-    <div class="card"><span class="pill p-code">Código</span><h3 style="margin-top:3mm">Veracidad verificable</h3><p>Solo se usan datos de un archivo de hechos verificados con su fuente. El control automático marca toda cifra que no esté respaldada.</p></div>
-    <div class="card"><span class="pill p-ia">Agente</span><h3 style="margin-top:3mm">Revisión independiente</h3><p>Un agente de verificación, distinto del que redacta, revisa datos, marca y temas sensibles, y puede bloquear una publicación.</p></div>
+    <div class="card"><span class="pill p-h">Aprobación en dos niveles</span>
+      <p style="margin-top:3mm"><b style="color:#2F8F5B">Rápida, en lote:</b> contenido atemporal, efemérides y trivias.</p>
+      <p style="margin-top:2mm"><b style="color:#C8102E">Doble revisión:</b> coyuntura, emergencias, proyectos en discusión o postura gremial. Requiere dos personas distintas (Presidente, Secretario u otro integrante designado) y no entra en una aprobación en lote.</p></div>
+    <div class="card"><span class="pill p-code">Temas restringidos</span>
+      <p style="margin-top:3mm">El sistema <b>bloquea</b> por código: política partidista, conflictos judiciales abiertos, tragedias recientes con víctimas y pronunciamientos que no vengan firmados por el Consejo.</p>
+      <p style="margin-top:2mm">La lista es editable por la directiva. El agente de Verificación revisa además el sentido de cada texto.</p></div>
+    <div class="card"><span class="pill p-ia">Veracidad y revisión independiente</span>
+      <p style="margin-top:3mm">Solo se usan datos de un archivo de hechos verificados con su fuente; toda cifra sin respaldo se marca.</p>
+      <p style="margin-top:2mm">Un agente distinto del que redacta revisa datos, marca y tono, y puede bloquear una publicación.</p></div>
   </div>
-  <div class="cols c2" style="margin-top:6mm;gap:10mm">
-    <ul class="check"><li><b>Plan de respaldo:</b> si nadie alcanza a aprobar, se usan piezas atemporales ya aprobadas. La cuenta nunca se detiene y nada sale sin revisión.</li></ul>
-    <ul class="check"><li><b>Fotos con responsable:</b> cada imagen real queda registrada con quién la entregó; no se usan fotos de personas sin autorización.</li></ul>
+  <div class="cols c3" style="margin-top:5mm;gap:7mm">
+    <ul class="check"><li><b>Auditoría y respaldo en la nube:</b> cada decisión queda registrada y se copia sola al OneDrive o Google Drive institucional del Zonal.</li></ul>
+    <ul class="check"><li><b>Plan de respaldo:</b> si nadie alcanza a aprobar, se usan piezas atemporales ya aprobadas. Nada sale sin revisión.</li></ul>
+    <ul class="check"><li><b>Fotos con responsable:</b> cada imagen real queda registrada con quién la entregó.</li></ul>
   </div>
-  <div class="foot"><span>Colegio de Ingenieros de Chile A.G. · Consejo Zonal Coquimbo</span><span>7</span></div>
+  <div class="foot"><span>Reglas en marca/temas-restringidos.md y marca/hechos-verificados.md</span><span>7</span></div>
 </section>
 
 <!-- 8. Costos y eficiencia -->
@@ -169,9 +177,10 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
         <tr><th>Concepto</th><th>Pago mensual</th><th>Con pago anual</th></tr>
         <tr><td>Suscripción de Claude</td><td>US$20</td><td>US$20</td></tr>
         <tr><td>Upload-Post (plan Basic)</td><td>US$24</td><td>US$16</td></tr>
-        <tr><td>Total al mes</td><td><b>~$42.000 CLP</b></td><td><b>~$34.000 CLP</b></td></tr>
+        <tr><td>Total al mes, sin IVA</td><td>~$42.000 CLP</td><td>~$34.000 CLP</td></tr>
+        <tr><td>Total al mes, con IVA (19%)</td><td><b>~$49.800 CLP</b></td><td><b>~$40.700 CLP</b></td></tr>
       </table>
-      <p class="note">Upload-Post con pago anual: US$192 al año. Publica en Instagram, Facebook, LinkedIn y TikTok, incluidas las historias, desde una sola plataforma.</p>
+      <p class="note">En Chile, los servicios digitales extranjeros pagan 19% de IVA, que se suma al cobro de la tarjeta. Upload-Post con pago anual: US$192 + IVA al año.<br><b>Pago:</b> tarjeta corporativa del Zonal, o reembolso al encargado contra la factura mensual de cada servicio.</p>
     </div>
     <div>
       <div class="cols c2" style="gap:5mm">
@@ -216,7 +225,7 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
       <p class="note" style="margin-top:2.5mm">Cuando falta información, el sistema pregunta antes de actuar: eventos de la semana, quién aprueba, periodo del informe.</p>
     </div>
   </div>
-  <div class="foot"><span>Manual completo en docs/manual-operador.md · unos 45 minutos de trabajo humano a la semana</span><span>9</span></div>
+  <div class="foot"><span>Manual completo en docs/manual-operador.md · cerca de 1 hora de trabajo humano a la semana, la mitad en aprobación</span><span>9</span></div>
 </section>
 
 <!-- 10. Escalamiento -->
@@ -235,20 +244,23 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
 
 <!-- 11. Cierre -->
 <section class="navy">
-  <div class="kicker">Autoría y uso</div>
-  <h2 style="max-width:210mm">Ingeniería que construye país, también en lo digital</h2>
-  <div class="cols c2" style="gap:14mm;margin-top:4mm">
+  <div class="kicker">Próximos pasos</div>
+  <h2 style="max-width:230mm">¿Qué necesitamos hoy del Consejo para pasar a operación permanente?</h2>
+  <div class="cols c2" style="gap:12mm;margin-top:2mm">
+    <ol class="steps" style="color:#fff">
+      <li><b>Designar al aprobador titular y al suplente</b> del Zonal, y a quienes harán la doble revisión de los temas sensibles.</li>
+      <li><b>Definir el mecanismo de pago</b> de la suscripción: ~$40.700 CLP al mes con IVA en plan anual (o ~$49.800 en plan mensual).</li>
+      <li><b>Entregar acceso de publicación</b> a las cuentas de LinkedIn, Facebook y TikTok del Zonal, si se publicará en ellas.</li>
+      <li><b>Indicar la carpeta institucional</b> (OneDrive o Google Drive de coquimbo@ingenieros.cl) para el respaldo automático.</li>
+    </ol>
     <ul class="check">
       <li>Sistema desarrollado por <b>Alexander Hans Rojas Trostel</b>.</li>
-      <li>Licencia de uso para el Colegio de Ingenieros de Chile A.G. y sus Consejos Zonales, con fines institucionales y sin fines de lucro.</li>
-      <li>Uso comercial o redistribución, solo con autorización escrita del autor.</li>
-    </ul>
-    <ul class="check">
-      <li>Código, agentes, manual e instalador en un repositorio privado de GitHub: github.com/Alekztr/cm-colegio-ingenieros</li>
+      <li>Licencia de uso para el Colegio de Ingenieros de Chile A.G. y sus Consejos Zonales, con fines institucionales y sin fines de lucro. Uso comercial o redistribución, solo con autorización escrita del autor.</li>
+      <li>Repositorio privado: github.com/Alekztr/cm-colegio-ingenieros</li>
       <li>Consejo Zonal Coquimbo: Av. Balmaceda 417, of. 35, La Serena · coquimbo@ingenieros.cl</li>
     </ul>
   </div>
-  <img src="../marca/logos/CdI_logo_completo_negativo.svg" style="position:absolute;left:18mm;bottom:14mm;height:18mm;width:auto">
+  <img src="../marca/logos/CdI_logo_completo_negativo.svg" style="position:absolute;left:18mm;bottom:9mm;height:13mm;width:auto">
   <div class="foot"><span></span><span>@colegioingenieros_cqbo · ingenieros.cl</span></div>
 </section>
 

@@ -66,7 +66,10 @@ Antes de planificar, **pregunta** en una sola tanda:
 Termina con `node scripts/carpetas.mjs sync` y explica cómo revisar la carpeta `para-aprobar/`.
 
 ### aprobar
-1. Corre `node scripts/carpetas.mjs sync` y lista lo que hay en `para-aprobar/` (fecha, hora, tema, formato), agrupado por día.
+1. Corre `node scripts/carpetas.mjs sync` y lista lo que hay en `para-aprobar/` (fecha, hora, tema, formato), agrupado por día y separado por nivel de revisión (línea `Revisión:` de cada `texto.txt`):
+   - **Rápidas:** se pueden aprobar en lote.
+   - **Doble revisión:** se muestran aparte, una por una, con el motivo. Necesitan dos personas distintas; pregunta quién aprueba y, si falta la segunda, recuérdalo.
+   - **Bloqueadas:** explica el tema restringido y ofrece reescribir el post.
 2. **Pregunta** qué aprobar: todo, por día, por publicación o nada todavía. Si quiere cambios, pregunta cuáles, corrige `plan.json`, vuelve a renderizar con `--id` y muestra el resultado.
 3. Aprueba con `node scripts/carpetas.mjs aprobar <ids|fecha|todos> --por "<nombre>"` (usa `APROBADOR` de `.env`; si está vacío, pregunta el nombre).
 

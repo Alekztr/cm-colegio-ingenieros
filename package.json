@@ -13,7 +13,8 @@
     "cuenta": "node scripts/uploadpost.mjs cuenta",
     "metricas": "node scripts/uploadpost.mjs metricas --dias 30",
     "programar": "node scripts/uploadpost.mjs programar",
-    "listar": "node scripts/uploadpost.mjs listar"
+    "listar": "node scripts/uploadpost.mjs listar",
+    "respaldo": "node scripts/respaldo.mjs"
   },
   "dependencies": {
     "puppeteer-core": "^26.2.0"
