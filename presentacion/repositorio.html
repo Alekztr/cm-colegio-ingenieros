@@ -166,12 +166,12 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
   <div class="cols c2" style="gap:10mm">
     <div>
       <table>
-        <tr><th>Concepto</th><th>Costo mensual aprox.</th></tr>
-        <tr><td>Suscripción de Claude</td><td>~ US$20</td></tr>
-        <tr><td>Upload-Post (plan anual)</td><td>~ US$16</td></tr>
-        <tr><td>Total</td><td><b>~ $40.000 CLP</b></td></tr>
+        <tr><th>Concepto</th><th>Pago mensual</th><th>Con pago anual</th></tr>
+        <tr><td>Suscripción de Claude</td><td>US$20</td><td>US$20</td></tr>
+        <tr><td>Upload-Post (plan Basic)</td><td>US$24</td><td>US$16</td></tr>
+        <tr><td>Total al mes</td><td><b>~$42.000 CLP</b></td><td><b>~$34.000 CLP</b></td></tr>
       </table>
-      <p class="note">Publicación en Instagram, Facebook, LinkedIn y TikTok, incluidas las historias, desde una sola plataforma.</p>
+      <p class="note">Upload-Post con pago anual: US$192 al año. Publica en Instagram, Facebook, LinkedIn y TikTok, incluidas las historias, desde una sola plataforma.</p>
     </div>
     <div>
       <div class="cols c2" style="gap:5mm">
@@ -181,36 +181,42 @@ code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; backgro
       <p class="note">Lo mecánico corre como código en el computador: render de imágenes, revisión de textos que se salen, hashtags, cifras sin fuente y armado de carpetas.</p>
     </div>
   </div>
-  <div class="foot"><span>Valores referenciales a diciembre de 2026</span><span>8</span></div>
+  <div class="foot"><span>Valores referenciales a diciembre de 2026 · tipo de cambio aprox. $950 por dólar</span><span>8</span></div>
 </section>
 
 <!-- 9. Cómo se usa -->
 <section>
   <div class="bar"></div>
-  <div class="kicker">Operación</div>
-  <h2>Pensado para una persona sin conocimientos técnicos: unos 45 minutos a la semana</h2>
+  <div class="kicker">Instalación y uso</div>
+  <h2>Se instala en una tarde y se opera conversando en español</h2>
   <div class="cols c2" style="gap:12mm">
     <div>
-      <p style="font-weight:700;color:#0A2342;margin-bottom:3mm">Instalación (una vez)</p>
+      <p style="font-weight:700;color:#0A2342;margin-bottom:3mm">Instalación (una sola vez)</p>
       <ol class="steps">
-        <li>Instalar Node.js, Google Chrome y la aplicación de Claude.</li>
-        <li>Descargar el repositorio y abrir la carpeta en Claude.</li>
-        <li>Escribir: <i>"instala el proyecto y verifica que todo esté bien"</i>.</li>
-        <li>Agregar la clave de Upload-Post y conectar las redes.</li>
+        <li>Instalar <b>Node.js</b>, <b>Google Chrome</b> y la aplicación de <b>Claude</b> (pestaña Code).</li>
+        <li>Crear una carpeta, por ejemplo <i>Redes Colegio</i>, y abrirla en Claude Code como proyecto.</li>
+        <li>Descargar el repositorio en esa carpeta:<br><code>github.com/&lt;cuenta&gt;/cm-colegio-ingenieros</code></li>
+        <li>Escribir <code>/colegio inicio</code>: instala lo necesario, pide la <b>clave de la API de Upload-Post</b> y revisa que las redes estén conectadas.</li>
+        <li>Escribir <code>/colegio semana</code> para preparar el primer contenido.</li>
       </ol>
     </div>
     <div>
-      <p style="font-weight:700;color:#0A2342;margin-bottom:3mm">Cada semana, conversando en español</p>
+      <p style="font-weight:700;color:#0A2342;margin-bottom:3mm">Comandos del sistema</p>
       <table>
-        <tr><td>Lunes</td><td>"planifica la semana" · enviar fotos de eventos</td></tr>
-        <tr><td>Lunes a jueves</td><td>Revisar la carpeta y responder "apruebo todo" o pedir cambios</td></tr>
-        <tr><td>Luego</td><td>"programa lo aprobado"</td></tr>
-        <tr><td>3 veces/semana</td><td>Pegar comentarios recibidos para preparar respuestas</td></tr>
-        <tr><td>Mensual</td><td>"cómo vamos con las métricas"</td></tr>
+        <tr><td><code>/colegio ayuda</code></td><td>Lista de comandos</td></tr>
+        <tr><td><code>/colegio agentes</code></td><td>El equipo y qué hace cada agente</td></tr>
+        <tr><td><code>/colegio diagrama</code></td><td>El flujo completo, explicado</td></tr>
+        <tr><td><code>/colegio estado</code></td><td>Qué está programado y qué falta</td></tr>
+        <tr><td><code>/colegio aprobar</code></td><td>Revisar y aprobar lo pendiente</td></tr>
+        <tr><td><code>/colegio programar</code></td><td>Publicar lo aprobado en las redes</td></tr>
+        <tr><td><code>/colegio comentarios</code></td><td>Respuestas propuestas a la comunidad</td></tr>
+        <tr><td><code>/colegio metricas</code></td><td>Cifras y variación de la cuenta</td></tr>
+        <tr><td><code>/colegio reporte</code></td><td>Informe en PDF: qué funcionó y qué hacer</td></tr>
       </table>
+      <p class="note" style="margin-top:2.5mm">Cuando falta información, el sistema pregunta antes de actuar: eventos de la semana, quién aprueba, periodo del informe.</p>
     </div>
   </div>
-  <div class="foot"><span>Manual completo en docs/manual-operador.md</span><span>9</span></div>
+  <div class="foot"><span>Manual completo en docs/manual-operador.md · unos 45 minutos de trabajo humano a la semana</span><span>9</span></div>
 </section>
 
 <!-- 10. Escalamiento -->

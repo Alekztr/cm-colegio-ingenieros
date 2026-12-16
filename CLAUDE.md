@@ -142,8 +142,13 @@ por-aprobar-escuela/           entrega para la directiva: posts/, carruseles/, h
 .claude/skills/                skills del Community Manager
 ```
 
+## Comando /colegio
+El usuario opera con `/colegio <subcomando>` (`.claude/commands/colegio.md`): ayuda, inicio, agentes, diagrama, estado, semana, aprobar, programar, comentarios, metricas, reporte. Lo mecánico lo hace `scripts/colegio.mjs`. Pregunta al usuario (AskUserQuestion) solo cuando falte información que cambie el resultado.
+
 ## Comandos rápidos
 ```
+node scripts/colegio.mjs estado
+node scripts/colegio.mjs reporte --dias 7
 node scripts/uploadpost.mjs cuenta
 node scripts/uploadpost.mjs metricas --dias 30
 node scripts/uploadpost.mjs programar contenido/2026-W51/plan.json --dry-run

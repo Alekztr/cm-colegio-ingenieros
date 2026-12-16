@@ -47,36 +47,45 @@ Quien crea no aprueba y quien publica no edita. Las definiciones están en `.cla
 - [Claude Code](https://claude.com/claude-code) con una suscripción de Claude
 - Cuenta de [Upload-Post](https://upload-post.com) con las redes conectadas (Instagram de tipo Empresa)
 
-Costo fijo estimado: ~$40.000 CLP al mes (Claude + Upload-Post).
+Costo fijo estimado: ~$34.000 CLP al mes con Upload-Post en pago anual, o ~$42.000 CLP con pago mensual (Claude US$20 + Upload-Post US$16 o US$24).
 
 ## Instalación
 
+1. Crea una carpeta (por ejemplo `Redes Colegio`) y ábrela en Claude Code como proyecto.
+2. Descarga el repositorio en esa carpeta:
+
 ```bash
-git clone <url-del-repositorio>
-cd <carpeta>
+git clone <url-del-repositorio> .
 npm install
-npm run verificar
 ```
 
-`npm run verificar` crea el archivo `.env` si no existe y dice qué falta. Completa en `.env` la clave de Upload-Post y el nombre de quien aprueba. El archivo `.env` nunca se sube a GitHub.
+3. En Claude Code escribe `/colegio inicio`. Revisa la instalación (`npm run verificar`), crea el archivo `.env` y te guía para poner la clave de la API de Upload-Post. Completa en `.env` la clave de Upload-Post y el nombre de quien aprueba. El archivo `.env` nunca se sube a GitHub.
 
 Para adaptarlo a otro Consejo Zonal, edita `CLAUDE.md` (cuenta, contacto, horarios) y `marca/hechos-verificados.md` (datos propios con su fuente).
 
 La guía paso a paso para una persona sin experiencia técnica está en [docs/manual-operador.md](docs/manual-operador.md).
 
-## Uso semanal
+## Uso: comandos /colegio
 
-Abre la carpeta en Claude Code y escribe, en orden:
+Dentro de Claude Code, escribe `/colegio` seguido de un subcomando. Cuando falta información, Claude pregunta antes de actuar.
 
-1. `planifica la semana`
-2. `diseña y revisa la semana`
-3. Revisa `para-aprobar/` y responde `apruebo todo` (o indica cambios)
-4. `programa lo aprobado`
-5. Una vez por semana: `cómo vamos con las métricas`
+| Comando | Para qué sirve |
+|---|---|
+| `/colegio ayuda` | Lista de comandos |
+| `/colegio inicio` | Instalar y dejar todo listo desde cero (pide la clave de Upload-Post y quién aprueba) |
+| `/colegio agentes` | El equipo de agentes y qué hace cada uno |
+| `/colegio diagrama` | El diagrama del flujo y qué hace cada parte |
+| `/colegio estado` | Qué está programado, qué falta aprobar, cuota y banco de reserva |
+| `/colegio semana` | Preparar el contenido de la próxima semana (pregunta por eventos y fotos) |
+| `/colegio aprobar` | Revisar y aprobar lo pendiente, con registro |
+| `/colegio programar` | Programar lo aprobado en las redes |
+| `/colegio comentarios` | Respuestas propuestas a comentarios y mensajes |
+| `/colegio metricas` | Cifras de la cuenta y variación respecto de la medición anterior |
+| `/colegio reporte` | Informe en PDF: cada publicación con su Puntaje de Valor, qué funcionó por pilar, formato y horario, y acciones |
 
 Nada se publica sin un "sí" explícito de una persona.
 
-## Comandos
+## Comandos de terminal
 
 | Comando | Qué hace |
 |---|---|
@@ -90,6 +99,8 @@ Nada se publica sin un "sí" explícito de una persona.
 | `npm run listar` | Lo programado en Upload-Post |
 | `npm run metricas` | Métricas de los últimos 30 días |
 | `npm run reserva` | Estado del banco de reserva |
+| `node scripts/colegio.mjs estado` | Panel de estado |
+| `node scripts/colegio.mjs reporte --dias 7` | Informe en `informes/` (luego `pdf <archivo.md>`) |
 
 ## Estructura
 
