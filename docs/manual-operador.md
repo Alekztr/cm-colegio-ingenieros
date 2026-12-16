@@ -10,7 +10,7 @@ Guía para la persona que maneja las redes del Consejo Zonal. No necesitas saber
 2. **Instala Google Chrome** si no lo tienes.
 3. **Instala la aplicación de Claude** (https://claude.com/download) e inicia sesión con la cuenta del Colegio. Abre la pestaña **Code**.
 4. **Crea una carpeta** en el Escritorio, por ejemplo `Redes Colegio`.
-5. **Descarga el proyecto** en esa carpeta: en GitHub, botón verde **Code → Download ZIP**, y descomprime su contenido dentro de la carpeta.
+5. **Descarga el proyecto** en esa carpeta: en https://github.com/Alekztr/cm-colegio-ingenieros (repositorio privado: pide acceso al autor), botón verde **Code → Download ZIP**, y descomprime su contenido dentro de la carpeta.
 6. En la app de Claude, pestaña Code, **elige esa carpeta** como carpeta de trabajo (será tu proyecto).
 7. Escribe `/colegio inicio`. Claude instala lo necesario, revisa todo y te pide la **clave de Upload-Post**. Cópiala desde https://app.upload-post.com → *API Keys* y pégala en el archivo `.env` (Claude te dirá cómo). No la pegues en el chat.
 8. En Upload-Post, conecta las redes del Zonal (Instagram de tipo Empresa, Facebook, LinkedIn y TikTok).

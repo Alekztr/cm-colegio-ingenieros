@@ -55,7 +55,7 @@ Costo fijo estimado: ~$34.000 CLP al mes con Upload-Post en pago anual, o ~$42.0
 2. Descarga el repositorio en esa carpeta:
 
 ```bash
-git clone <url-del-repositorio> .
+git clone https://github.com/Alekztr/cm-colegio-ingenieros.git .
 npm install
 ```
 
