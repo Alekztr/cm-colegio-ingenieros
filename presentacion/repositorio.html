@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Community Manager con agentes de IA · Colegio de Ingenieros de Chile A.G.</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap');
+@page { size: 297mm 167mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: 'Montserrat', Arial, sans-serif; color: #1c2536; }
+section { width: 297mm; height: 167mm; position: relative; overflow: hidden; page-break-after: always; padding: 13mm 18mm 16mm; background: #fff; display: flex; flex-direction: column; justify-content: center; }
+section:last-child { page-break-after: auto; }
+.navy { background: #0A2342; color: #fff; }
+.kicker { font-size: 8.5pt; font-weight: 700; letter-spacing: 2pt; text-transform: uppercase; color: #C8102E; margin-bottom: 3mm; }
+.navy .kicker { color: #9CC3EA; }
+h1 { font-size: 30pt; font-weight: 800; line-height: 1.08; letter-spacing: -.4pt; }
+h2 { font-size: 20pt; font-weight: 800; line-height: 1.15; color: #0A2342; letter-spacing: -.2pt; margin-bottom: 6mm; max-width: 225mm; }
+.navy h2 { color: #fff; }
+p, li { font-size: 10.5pt; line-height: 1.5; }
+.lead { font-size: 12.5pt; line-height: 1.5; color: #3a4558; max-width: 200mm; }
+.navy .lead { color: #c9d6e8; }
+.foot { position: absolute; left: 18mm; right: 18mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #8a93a3; }
+.navy .foot { color: #6f86a6; }
+.bar { position: absolute; left: 0; top: 0; width: 4mm; height: 100%; background: #C8102E; }
+.cols { display: grid; gap: 7mm; }
+.c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c4 { grid-template-columns: repeat(4, 1fr); }
+.card { border: 1px solid #dde2ea; border-radius: 3mm; padding: 5mm 5.5mm; background: #fff; }
+.card h3 { font-size: 11pt; font-weight: 700; color: #0A2342; margin-bottom: 2mm; }
+.card p { font-size: 9.5pt; color: #46516a; }
+.num { font-size: 30pt; font-weight: 800; color: #0A2342; line-height: 1; }
+.num small { font-size: 12pt; font-weight: 700; color: #C8102E; margin-left: 1mm; }
+.lbl { font-size: 9pt; color: #5b6475; margin-top: 2mm; line-height: 1.35; }
+table { width: 100%; border-collapse: collapse; font-size: 9.3pt; }
+th { text-align: left; font-weight: 700; color: #0A2342; border-bottom: 2px solid #0A2342; padding: 2mm 2.5mm; }
+td { border-bottom: 1px solid #e3e7ee; padding: 1.9mm 2.5mm; vertical-align: top; color: #33405a; }
+td:first-child { font-weight: 600; color: #0A2342; white-space: nowrap; }
+code, .mono { font-family: 'IBM Plex Mono', monospace; font-size: 8.8pt; background: #eef1f6; padding: .3mm 1.4mm; border-radius: 1mm; color: #0A2342; }
+.steps { counter-reset: s; list-style: none; }
+.steps li { counter-increment: s; position: relative; padding-left: 11mm; margin-bottom: 3.6mm; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: -.3mm; width: 7mm; height: 7mm; border-radius: 50%; background: #0A2342; color: #fff; font-weight: 700; font-size: 9pt; display: grid; place-items: center; }
+.pill { display: inline-block; font-size: 7.5pt; font-weight: 700; letter-spacing: .6pt; text-transform: uppercase; padding: .8mm 2.4mm; border-radius: 10mm; }
+.p-ia { background: #e6eef9; color: #1E5EB8; } .p-code { background: #e5f3eb; color: #2F8F5B; } .p-h { background: #fbf0dc; color: #8a5a12; }
+.check li { list-style: none; padding-left: 6mm; position: relative; margin-bottom: 2.2mm; }
+.check li::before { content: ''; position: absolute; left: 0; top: 2.1mm; width: 2.4mm; height: 2.4mm; background: #C8102E; border-radius: .5mm; }
+.navy .check li::before { background: #9CC3EA; }
+.note { font-size: 8.5pt; color: #6b7383; margin-top: 4mm; line-height: 1.45; }
+</style>
+</head>
+<body>
+
+<!-- 1. Portada -->
+<section class="navy" style="padding:0;display:block">
+  <div style="position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,#123A66 0,#0A2342 55%)"></div>
+  <div style="position:absolute;right:-30mm;top:-30mm;width:120mm;height:120mm;border:1px solid rgba(156,195,234,.18)"></div>
+  <div style="position:absolute;right:-10mm;top:-10mm;width:120mm;height:120mm;border:1px solid rgba(156,195,234,.12)"></div>
+  <div style="position:relative;padding:20mm 22mm">
+    <img src="../marca/logos/CdI_logo_completo_negativo.svg" style="height:24mm;width:auto">
+    <div style="margin-top:18mm" class="kicker">Propuesta institucional · Diciembre 2026</div>
+    <h1 style="max-width:200mm">Community Manager con agentes de inteligencia artificial</h1>
+    <p class="lead" style="margin-top:6mm">Un sistema que planifica, diseña, revisa y publica el contenido de redes sociales de un Consejo Zonal, con aprobación humana obligatoria. Prototipo en funcionamiento: Consejo Zonal Coquimbo.</p>
+  </div>
+  <div class="foot" style="bottom:10mm;left:22mm;right:22mm"><span>Autor: Alexander Hans Rojas Trostel</span><span>@colegioingenieros_cqbo · ingenieros.cl</span></div>
+</section>
+
+<!-- 2. El desafío -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">El desafío</div>
+  <h2>Mantener una presencia profesional y constante en redes, sin un equipo de comunicaciones dedicado</h2>
+  <div class="cols c3" style="margin-top:8mm">
+    <div class="card"><h3>Lo que pidió la directiva</h3><p>Subir seguidores, publicar historias todos los días y estar activos con contenido de calidad, coherente con la imagen del Colegio.</p></div>
+    <div class="card"><h3>El punto de partida</h3><p>La cuenta del Zonal tenía alrededor de 30 seguidores y 6 publicaciones. Sin ritmo, sin calendario y sin medición.</p></div>
+    <div class="card"><h3>La condición</h3><p>Nada puede publicarse sin revisión humana, los datos deben ser verificables y el costo debe ser bajo y fijo.</p></div>
+  </div>
+  <p class="note" style="margin-top:9mm">Meta secundaria: que más ingenieros de la Región de Coquimbo se colegien (ingenieros.cl/hazte-socio).</p>
+  <div class="foot"><span>Colegio de Ingenieros de Chile A.G. · Consejo Zonal Coquimbo</span><span>2</span></div>
+</section>
+
+<!-- 3. Resultados -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">Primeros resultados</div>
+  <h2>En su primera semana de operación, el sistema ya mostró crecimiento orgánico</h2>
+  <div class="cols c4" style="margin-top:6mm">
+    <div class="card"><div class="num">~20</div><div class="lbl">nuevos seguidores atribuibles al contenido publicado, sin contar los que llegaron por la difusión en WhatsApp y correo</div></div>
+    <div class="card"><div class="num">4.557</div><div class="lbl">vistas del contenido en los últimos 30 días</div></div>
+    <div class="card"><div class="num">835</div><div class="lbl">cuentas alcanzadas en los últimos 30 días</div></div>
+    <div class="card"><div class="num">3<small>/día</small></div><div class="lbl">publicaciones de feed, más historias diarias, de forma constante</div></div>
+  </div>
+  <div class="cols c2" style="margin-top:8mm;gap:10mm">
+    <ul class="check">
+      <li><b>Historias automáticas comprobadas:</b> el 15 de diciembre se publicó una historia en Instagram por API, sin intervención manual.</li>
+      <li><b>Programación real:</b> feed e historias de los días siguientes quedaron agendados desde el propio sistema.</li>
+    </ul>
+    <ul class="check">
+      <li><b>Cero publicaciones sin aprobación:</b> cada decisión queda registrada con nombre, fecha y hora.</li>
+      <li><b>Métricas por API:</b> seguidores, alcance e interacción se leen y guardan sin costo adicional.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Fuente: estadísticas de Instagram vía Upload-Post, 15/12/2026</span><span>3</span></div>
+</section>
+
+<!-- 4. Muestras -->
+<section style="background:#f4f6f9">
+  <div class="bar"></div>
+  <div class="kicker">Así se ve</div>
+  <h2>Piezas con la identidad oficial del Colegio, generadas por código</h2>
+  <div style="display:flex;gap:4.5mm;align-items:flex-end;justify-content:center;margin-top:2mm">
+    <img src="img/2026-12-16-1300-1.jpg" style="height:64mm;border-radius:1.5mm;box-shadow:0 2mm 5mm rgba(10,35,66,.15)">
+    <img src="img/2026-12-18-0900-1.jpg" style="height:64mm;border-radius:1.5mm;box-shadow:0 2mm 5mm rgba(10,35,66,.15)">
+    <img src="img/2026-12-17-0900-1.jpg" style="height:64mm;border-radius:1.5mm;box-shadow:0 2mm 5mm rgba(10,35,66,.15)">
+    <img src="img/2026-12-17-2000-1.jpg" style="height:64mm;border-radius:1.5mm;box-shadow:0 2mm 5mm rgba(10,35,66,.15)">
+    <img src="img/2026-12-16-0800-h1-1.jpg" style="height:64mm;border-radius:1.5mm;box-shadow:0 2mm 5mm rgba(10,35,66,.15)">
+  </div>
+  <p class="note">Paleta, tipografía y signo oficiales según la guía del equipo de marketing. 16 plantillas: portada, dato, cifra, mito o realidad, trivia, lista, evento, cita, foto, historia y otras. Formatos: post 1080×1350, carrusel e historia 1080×1920.</p>
+  <div class="foot"><span>Colegio de Ingenieros de Chile A.G. · Consejo Zonal Coquimbo</span><span>4</span></div>
+</section>
+
+<!-- 5. Equipo de agentes -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">El equipo</div>
+  <h2>Once roles definidos, como en una agencia: quien crea no aprueba y quien publica no edita</h2>
+  <table>
+    <tr><th>Agente</th><th>Responsabilidad</th><th>Agente</th><th>Responsabilidad</th></tr>
+    <tr><td>Director Editorial</td><td>Coordina el ciclo; único interlocutor con la persona responsable</td><td>Estética del Feed</td><td>Armonía de la grilla del perfil vista en celular</td></tr>
+    <tr><td>Investigación y Tendencias</td><td>Noticias, efemérides y nichos, siempre con fuente</td><td>Verificación y Marca</td><td>Datos, ortografía, marca y temas sensibles; puede bloquear</td></tr>
+    <tr><td>Planificación</td><td>Calendario semanal y mezcla de temas</td><td>Material y Fotografías</td><td>Pide fotos y datos reales y registra quién los entrega</td></tr>
+    <tr><td>Redacción</td><td>Textos, hashtags y versión para cada red</td><td>Publicación</td><td>Programa solo lo aprobado</td></tr>
+    <tr><td>Diseño</td><td>Render de las piezas con plantillas de marca</td><td>Métricas y Resultados</td><td>Indicadores, Puntaje de Valor y aprendizajes</td></tr>
+    <tr><td></td><td></td><td>Comunidad</td><td>Propone respuestas; una persona las envía</td></tr>
+  </table>
+  <div class="foot"><span>Definiciones en .claude/agents/ del repositorio</span><span>5</span></div>
+</section>
+
+<!-- 6. Flujo -->
+<section style="padding:12mm 12mm 10mm;display:block">
+  <div class="kicker" style="margin-left:6mm">El flujo semanal</div>
+  <img src="diagrama-flujo.png" style="width:100%;margin-top:1mm;border:1px solid #e3e7ee;border-radius:2mm">
+  <div class="foot"><span>Agentes de IA, procesos automáticos y validación humana</span><span>6</span></div>
+</section>
+
+<!-- 7. Control y gobernanza -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">Control y gobernanza</div>
+  <h2>La institución decide qué se publica. El sistema solo propone</h2>
+  <div class="cols c3">
+    <div class="card"><span class="pill p-h">Persona</span><h3 style="margin-top:3mm">Aprobación obligatoria</h3><p>Cada pieza espera en una carpeta para aprobar. Sin un "sí" explícito no se programa. Cada aprobación, rechazo y publicación queda en un registro de auditoría con nombre y hora.</p></div>
+    <div class="card"><span class="pill p-code">Código</span><h3 style="margin-top:3mm">Veracidad verificable</h3><p>Solo se usan datos de un archivo de hechos verificados con su fuente. El control automático marca toda cifra que no esté respaldada.</p></div>
+    <div class="card"><span class="pill p-ia">Agente</span><h3 style="margin-top:3mm">Revisión independiente</h3><p>Un agente de verificación, distinto del que redacta, revisa datos, marca y temas sensibles, y puede bloquear una publicación.</p></div>
+  </div>
+  <div class="cols c2" style="margin-top:6mm;gap:10mm">
+    <ul class="check"><li><b>Plan de respaldo:</b> si nadie alcanza a aprobar, se usan piezas atemporales ya aprobadas. La cuenta nunca se detiene y nada sale sin revisión.</li></ul>
+    <ul class="check"><li><b>Fotos con responsable:</b> cada imagen real queda registrada con quién la entregó; no se usan fotos de personas sin autorización.</li></ul>
+  </div>
+  <div class="foot"><span>Colegio de Ingenieros de Chile A.G. · Consejo Zonal Coquimbo</span><span>7</span></div>
+</section>
+
+<!-- 8. Costos y eficiencia -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">Costos y eficiencia</div>
+  <h2>Costo fijo bajo: el computador hace el trabajo mecánico y la IA solo lo que requiere criterio</h2>
+  <div class="cols c2" style="gap:10mm">
+    <div>
+      <table>
+        <tr><th>Concepto</th><th>Costo mensual aprox.</th></tr>
+        <tr><td>Suscripción de Claude</td><td>~ US$20</td></tr>
+        <tr><td>Upload-Post (plan anual)</td><td>~ US$16</td></tr>
+        <tr><td>Total</td><td><b>~ $40.000 CLP</b></td></tr>
+      </table>
+      <p class="note">Publicación en Instagram, Facebook, LinkedIn y TikTok, incluidas las historias, desde una sola plataforma.</p>
+    </div>
+    <div>
+      <div class="cols c2" style="gap:5mm">
+        <div class="card"><div class="num">~60<small>%</small></div><div class="lbl">menos consumo de IA por semana frente al diseño inicial</div></div>
+        <div class="card"><div class="num">0</div><div class="lbl">costo de IA en diseño, control de calidad, grilla, aprobación y programación</div></div>
+      </div>
+      <p class="note">Lo mecánico corre como código en el computador: render de imágenes, revisión de textos que se salen, hashtags, cifras sin fuente y armado de carpetas.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Valores referenciales a diciembre de 2026</span><span>8</span></div>
+</section>
+
+<!-- 9. Cómo se usa -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">Operación</div>
+  <h2>Pensado para una persona sin conocimientos técnicos: unos 45 minutos a la semana</h2>
+  <div class="cols c2" style="gap:12mm">
+    <div>
+      <p style="font-weight:700;color:#0A2342;margin-bottom:3mm">Instalación (una vez)</p>
+      <ol class="steps">
+        <li>Instalar Node.js, Google Chrome y la aplicación de Claude.</li>
+        <li>Descargar el repositorio y abrir la carpeta en Claude.</li>
+        <li>Escribir: <i>"instala el proyecto y verifica que todo esté bien"</i>.</li>
+        <li>Agregar la clave de Upload-Post y conectar las redes.</li>
+      </ol>
+    </div>
+    <div>
+      <p style="font-weight:700;color:#0A2342;margin-bottom:3mm">Cada semana, conversando en español</p>
+      <table>
+        <tr><td>Lunes</td><td>"planifica la semana" · enviar fotos de eventos</td></tr>
+        <tr><td>Lunes a jueves</td><td>Revisar la carpeta y responder "apruebo todo" o pedir cambios</td></tr>
+        <tr><td>Luego</td><td>"programa lo aprobado"</td></tr>
+        <tr><td>3 veces/semana</td><td>Pegar comentarios recibidos para preparar respuestas</td></tr>
+        <tr><td>Mensual</td><td>"cómo vamos con las métricas"</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>Manual completo en docs/manual-operador.md</span><span>9</span></div>
+</section>
+
+<!-- 10. Escalamiento -->
+<section>
+  <div class="bar"></div>
+  <div class="kicker">Hoja de ruta</div>
+  <h2>De un Consejo Zonal a la red del Colegio</h2>
+  <div class="cols c3">
+    <div class="card" style="border-top:3px solid #C8102E"><p class="kicker" style="margin-bottom:2mm">Etapa 1 · Hoy</p><h3>Prototipo Coquimbo</h3><p>Sistema operando en @colegioingenieros_cqbo. Ajuste de contenidos según métricas reales.</p></div>
+    <div class="card" style="border-top:3px solid #1E5EB8"><p class="kicker" style="margin-bottom:2mm;color:#1E5EB8">Etapa 2 · Regional</p><h3>Otros Consejos Zonales</h3><p>Cada Zonal instala su copia y adapta su identidad local, contacto y hechos verificados. Mismo estándar de marca y aprobación.</p></div>
+    <div class="card" style="border-top:3px solid #0A2342"><p class="kicker" style="margin-bottom:2mm;color:#0A2342">Etapa 3 · Nacional</p><h3>Coordinación central</h3><p>Calendario común para campañas nacionales, indicadores comparables entre Zonales y gobernanza definida por el Colegio.</p></div>
+  </div>
+  <p class="note" style="margin-top:8mm">Decisiones pendientes para escalar: quién aprueba en cada Zonal, quién administra las cuentas y la suscripción, y el alcance de la coordinación nacional.</p>
+  <div class="foot"><span>Colegio de Ingenieros de Chile A.G.</span><span>10</span></div>
+</section>
+
+<!-- 11. Cierre -->
+<section class="navy">
+  <div class="kicker">Autoría y uso</div>
+  <h2 style="max-width:210mm">Ingeniería que construye país, también en lo digital</h2>
+  <div class="cols c2" style="gap:14mm;margin-top:4mm">
+    <ul class="check">
+      <li>Sistema desarrollado por <b>Alexander Hans Rojas Trostel</b>.</li>
+      <li>Licencia de uso para el Colegio de Ingenieros de Chile A.G. y sus Consejos Zonales, con fines institucionales y sin fines de lucro.</li>
+      <li>Uso comercial o redistribución, solo con autorización escrita del autor.</li>
+    </ul>
+    <ul class="check">
+      <li>Código, agentes, manual e instalador en un repositorio privado de GitHub.</li>
+      <li>Consejo Zonal Coquimbo: Av. Balmaceda 417, of. 35, La Serena · coquimbo@ingenieros.cl</li>
+    </ul>
+  </div>
+  <img src="../marca/logos/CdI_logo_completo_negativo.svg" style="position:absolute;left:18mm;bottom:14mm;height:18mm;width:auto">
+  <div class="foot"><span></span><span>@colegioingenieros_cqbo · ingenieros.cl</span></div>
+</section>
+
+</body>
+</html>
