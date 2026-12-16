@@ -1,0 +1,28 @@
+{
+  "name": "cm-colegio-ingenieros",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "render": "node scripts/render.mjs",
+    "revisar": "node scripts/revisar.mjs",
+    "grilla": "node scripts/grilla.mjs",
+    "sync": "node scripts/carpetas.mjs sync",
+    "aprobar": "node scripts/carpetas.mjs aprobar",
+    "reserva": "node scripts/reserva.mjs estado",
+    "cuenta": "node scripts/uploadpost.mjs cuenta",
+    "metricas": "node scripts/uploadpost.mjs metricas --dias 30",
+    "programar": "node scripts/uploadpost.mjs programar",
+    "listar": "node scripts/uploadpost.mjs listar"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.2.0"
+  },
+  "version": "1.0.0",
+  "description": "Community Manager con agentes de IA para el Colegio de Ingenieros de Chile A.G. (prototipo: Consejo Zonal Coquimbo)",
+  "author": "Alexander Hans Rojas Trostel",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,37 @@
+# Secretos y datos locales (nunca se suben)
+.env
+aprobaciones.log
+.claude/settings.local.json
+
+# Dependencias y caché
+node_modules/
+.cache/
+
+# Material generado (se recrea con los scripts)
+contenido/*/html/
+contenido/*/img/
+contenido/*/hojas/
+contenido/*/preview.html
+contenido/grilla.*
+propuestas/*/img/
+propuestas/*/html/
+propuestas/*/propuesta.html
+
+# Entregas y carpetas de trabajo de cada instalación
+para-aprobar/
+aprobados/
+por-aprobar-escuela/
+
+# Datos de la cuenta y fotos reales (privados del Zonal)
+contenido/metricas.csv
+marca/fotos/*
+!marca/fotos/registro.md
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Presentación anterior (desactualizada: Socialync y 4 posts al día)
+presentacion/Community-Manager-Zonal-Coquimbo.pdf
+presentacion/proyecto-community-manager.html
+propuestas/*/preview.html

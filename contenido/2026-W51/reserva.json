@@ -1,0 +1,1147 @@
+{
+  "semana": "2026-W51",
+  "estado": "reserva",
+  "horarios": [
+    "09:00",
+    "13:00",
+    "18:30",
+    "21:00"
+  ],
+  "posts": [
+    {
+      "id": "2026-12-16-0900",
+      "fecha": "2026-12-16",
+      "hora": "09:00",
+      "pilar": "comunidad",
+      "formato": "post",
+      "tema": "Minería en Ruta III",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Así fue",
+            "titulo": "Seminario [[Minería en Ruta III]]",
+            "texto": "En septiembre de 2025 reunimos a la industria, el turismo y la agricultura para conversar sobre sostenibilidad en la región."
+          }
+        }
+      ],
+      "caption": "⛏️🌱 Recordamos el seminario Minería en Ruta III.\n\nEn septiembre de 2025, el Consejo Zonal Coquimbo participó en este encuentro que reunió a la industria, el turismo y la agricultura en torno a la sostenibilidad regional.\n\n¿Qué tema te gustaría ver en la próxima edición? 👇",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-16-0900-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-16-1300",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "pilar": "beneficios",
+      "formato": "post",
+      "tema": "Convenios en educación",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Beneficio socios",
+            "titulo": "Descuentos en [[postgrados]] y educación",
+            "texto": "Los socios acceden a convenios en educación y postgrado, además de descuentos en automotoras, telefonía y librerías.",
+            "nota": "Detalle de convenios en ingenieros.cl"
+          }
+        }
+      ],
+      "caption": "🎓 ¿Estás pensando en un magíster o diplomado?\n\nComo socio del Colegio de Ingenieros accedes a convenios en educación y postgrado, más descuentos en automotoras, telefonía, librerías y más.\n\n👉 Revisa los convenios vigentes en ingenieros.cl\n📍 Consejo Zonal Coquimbo · Av. Balmaceda 417, of. 35, La Serena",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería",
+        "#RecienTitulados",
+        "#IngenieroChileno",
+        "#EmpleoIngeniería",
+        "#DesarrolloProfesional"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-16-1300-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-16-1830",
+      "fecha": "2026-12-16",
+      "hora": "18:30",
+      "pilar": "region",
+      "formato": "carrusel",
+      "tema": "Tsunami 2015 e ingeniería costera",
+      "slides": [
+        {
+          "plantilla": "portada",
+          "datos": {
+            "etiqueta": "Coquimbo · 2015",
+            "titulo": "Lo que el tsunami nos [[enseñó]]",
+            "bajada": "Ingeniería para vivir junto al mar",
+            "swipe": true
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "16 de septiembre de 2015",
+            "titulo": "El terremoto de Illapel generó un [[tsunami]]",
+            "texto": "El borde costero de Coquimbo fue uno de los sectores más afectados por las olas."
+          }
+        },
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "3",
+            "titulo": "frentes",
+            "subtitulo": "de la ingeniería costera",
+            "items": [
+              {
+                "titulo": "Vías de evacuación",
+                "texto": "Rutas claras hacia zonas seguras."
+              },
+              {
+                "titulo": "Obras de borde costero",
+                "texto": "Diseño que considera el riesgo de tsunami."
+              },
+              {
+                "titulo": "Alerta temprana",
+                "texto": "Monitoreo y comunicación oportuna."
+              }
+            ]
+          }
+        },
+        {
+          "plantilla": "cierre",
+          "datos": {
+            "cta": "¿Conoces tu vía de evacuación?",
+            "titulo": "Prepararse también es ingeniería"
+          }
+        }
+      ],
+      "caption": "🌊 El 16 de septiembre de 2015, el terremoto de Illapel generó un tsunami que golpeó el borde costero de Coquimbo.\n\nDesde entonces, la ingeniería costera, la planificación de vías de evacuación y los sistemas de alerta son parte clave de vivir junto al mar.\n\n¿Conoces tu vía de evacuación? Desliza 👉 y comparte.",
+      "hashtags": [
+        "#IngenieríaSísmica",
+        "#IngenieríaCivil",
+        "#Tsunami",
+        "#Construcción",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-16-1830-1.jpg",
+        "img/2026-12-16-1830-2.jpg",
+        "img/2026-12-16-1830-3.jpg",
+        "img/2026-12-16-1830-4.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-16-2100",
+      "fecha": "2026-12-16",
+      "hora": "21:00",
+      "pilar": "interaccion",
+      "formato": "post",
+      "tema": "Trivia Rubin",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Trivia",
+            "pregunta": "¿En qué cerro de la región está el Observatorio [[Vera C. Rubin]]?",
+            "opciones": [
+              "Cerro Tololo",
+              "Cerro Pachón",
+              "Cerro La Silla"
+            ]
+          }
+        }
+      ],
+      "caption": "🧠 Trivia de astronomía regional.\n\n¿En qué cerro de la Región de Coquimbo está el Observatorio Vera C. Rubin?\n\nResponde A, B o C. La respuesta está en el primer comentario 😉",
+      "hashtags": [
+        "#Astronomía",
+        "#ValleDelElqui",
+        "#Vicuña",
+        "#Astroturismo",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "primerComentario": "✅ Respuesta: B) Cerro Pachón, donde también está el telescopio Gemini Sur.",
+      "estado": "borrador",
+      "imagenes": [
+        "img/2026-12-16-2100-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-0900",
+      "fecha": "2026-12-17",
+      "hora": "09:00",
+      "pilar": "educativo",
+      "formato": "post",
+      "tema": "Magnitud vs intensidad",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "titulo": "[[Magnitud]] e intensidad no son lo mismo",
+            "texto": "La magnitud mide la energía liberada por un sismo. La intensidad (escala de Mercalli) mide cómo se sintió y sus efectos en cada lugar.",
+            "nota": "Un mismo sismo: una magnitud, muchas intensidades."
+          }
+        }
+      ],
+      "caption": "🌎 ¿Magnitud o intensidad? No son lo mismo.\n\n📈 Magnitud: la energía que libera el sismo. Es un solo valor.\n🏠 Intensidad (Mercalli): cómo se sintió y qué efectos tuvo en cada lugar. Cambia según la distancia y el suelo.\n\nGuárdalo para el próximo temblor 📌",
+      "hashtags": [
+        "#IngenieríaSísmica",
+        "#IngenieríaCivil",
+        "#Tsunami",
+        "#Construcción",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-17-0900-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-1300",
+      "fecha": "2026-12-17",
+      "hora": "13:00",
+      "pilar": "comunidad",
+      "formato": "post",
+      "tema": "17 consejos zonales",
+      "slides": [
+        {
+          "plantilla": "cifra",
+          "datos": {
+            "etiqueta": "Somos red",
+            "cifra": "17",
+            "titulo": "consejos zonales a lo\nlargo de Chile",
+            "detalle": "Uno de ellos es Coquimbo",
+            "letraChica": "El Colegio también tiene 11 consejos de especialidades y más de 15 comisiones."
+          }
+        }
+      ],
+      "caption": "🇨🇱 El Colegio de Ingenieros de Chile está presente a lo largo del país con 17 consejos zonales.\n\nEl Consejo Zonal Coquimbo representa a la ingeniería de nuestra región y se conecta con 11 consejos de especialidades y más de 15 comisiones a nivel nacional.\n\nSer parte del Colegio es ser parte de una red nacional 🤝",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-17-1300-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-1830",
+      "fecha": "2026-12-17",
+      "hora": "18:30",
+      "pilar": "region",
+      "formato": "carrusel",
+      "tema": "Energía solar en la región",
+      "slides": [
+        {
+          "plantilla": "portada",
+          "datos": {
+            "etiqueta": "Región de Coquimbo",
+            "titulo": "El [[sol]] del norte también genera energía",
+            "bajada": "Ingeniería fotovoltaica en nuestra región",
+            "swipe": true
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Recurso",
+            "titulo": "Cielos despejados y alta [[radiación]] solar",
+            "texto": "Las mismas condiciones que atraen a los observatorios hacen del norte de Chile un lugar privilegiado para la energía solar."
+          }
+        },
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "3",
+            "titulo": "desafíos",
+            "subtitulo": "de una planta solar",
+            "items": [
+              {
+                "titulo": "Polvo y limpieza",
+                "texto": "La suciedad reduce la generación."
+              },
+              {
+                "titulo": "Almacenamiento",
+                "texto": "Guardar energía para la noche."
+              },
+              {
+                "titulo": "Transmisión",
+                "texto": "Llevar la energía a donde se usa."
+              }
+            ]
+          }
+        },
+        {
+          "plantilla": "cierre",
+          "datos": {
+            "cta": "Guarda y comparte"
+          }
+        }
+      ],
+      "caption": "☀️ Los cielos limpios del norte no solo sirven para mirar estrellas: también generan electricidad.\n\nLa alta radiación solar convierte a la zona en un lugar ideal para plantas fotovoltaicas, con desafíos de ingeniería como la limpieza de paneles, el almacenamiento y la transmisión.\n\nDesliza 👉 y guarda este post.",
+      "hashtags": [
+        "#EnergíaSolar",
+        "#EnergíaRenovable",
+        "#Sostenibilidad",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-17-1830-1.jpg",
+        "img/2026-12-17-1830-2.jpg",
+        "img/2026-12-17-1830-3.jpg",
+        "img/2026-12-17-1830-4.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-2100",
+      "fecha": "2026-12-17",
+      "hora": "21:00",
+      "pilar": "carrera",
+      "formato": "post",
+      "tema": "Habilidades blandas",
+      "slides": [
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "3",
+            "titulo": "habilidades",
+            "subtitulo": "que marcan la diferencia",
+            "items": [
+              {
+                "titulo": "Comunicar con claridad",
+                "texto": "Explicar lo técnico a no técnicos."
+              },
+              {
+                "titulo": "Trabajo en equipo",
+                "texto": "Proyectos con muchas disciplinas."
+              },
+              {
+                "titulo": "Criterio ético",
+                "texto": "Decidir bien cuando nadie mira."
+              }
+            ]
+          }
+        }
+      ],
+      "caption": "🧩 El cálculo te abre la puerta; las habilidades blandas te hacen crecer.\n\n1️⃣ Comunicar con claridad, también a quienes no son ingenieros.\n2️⃣ Trabajar en equipos multidisciplinarios.\n3️⃣ Tener criterio ético en cada decisión.\n\n¿Cuál agregarías tú? 👇",
+      "hashtags": [
+        "#RecienTitulados",
+        "#IngenieroChileno",
+        "#EmpleoIngeniería",
+        "#DesarrolloProfesional"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-17-2100-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-0900",
+      "fecha": "2026-12-18",
+      "hora": "09:00",
+      "pilar": "region",
+      "formato": "post",
+      "tema": "Embalse Puclaro",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Valle del Elqui",
+            "titulo": "Puclaro: el embalse que [[regula]] el río Elqui",
+            "texto": "Ubicado cerca de Vicuña, almacena agua para el riego del valle y es parte del paisaje del Elqui."
+          }
+        }
+      ],
+      "caption": "💧 Camino a Vicuña aparece un espejo de agua entre los cerros: el embalse Puclaro.\n\nRegula las aguas del río Elqui y asegura riego para la agricultura del valle. Es ingeniería hidráulica que sostiene la economía local.\n\n¿Lo has visitado? Cuéntanos 👇",
+      "hashtags": [
+        "#RecursosHídricos",
+        "#Desalación",
+        "#IngenieríaHidráulica",
+        "#Elqui",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-18-0900-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-1300",
+      "fecha": "2026-12-18",
+      "hora": "13:00",
+      "pilar": "beneficios",
+      "formato": "post",
+      "tema": "Menores de 30",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Menores de 30",
+            "titulo": "Colegiarte cuesta [[la mitad]] si tienes menos de 30",
+            "texto": "Los socios menores de 30 años tienen 50% de descuento en la cuota social. Un buen momento para empezar tu red profesional.",
+            "nota": "Postula en ingenieros.cl/hazte-socio"
+          }
+        }
+      ],
+      "caption": "🎓 ¿Menos de 30 años y ya titulado/a en ingeniería?\n\nTu cuota social en el Colegio de Ingenieros tiene un 50% de descuento.\n\nEmpieza a construir tu red profesional, accede a charlas gratuitas y convenios.\n\n👉 ingenieros.cl/hazte-socio\n\nEtiqueta a un compañero de generación 👇",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería",
+        "#RecienTitulados",
+        "#IngenieroChileno",
+        "#EmpleoIngeniería",
+        "#DesarrolloProfesional"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-18-1300-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-1830",
+      "fecha": "2026-12-18",
+      "hora": "18:30",
+      "pilar": "educativo",
+      "formato": "carrusel",
+      "tema": "Qué es BIM",
+      "slides": [
+        {
+          "plantilla": "portada",
+          "datos": {
+            "etiqueta": "Construcción digital",
+            "titulo": "¿Qué es [[BIM]] y por qué importa?",
+            "bajada": "Building Information Modeling en 3 slides",
+            "swipe": true
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Definición",
+            "titulo": "Un modelo digital con [[información]] del proyecto",
+            "texto": "BIM integra el diseño 3D con datos de materiales, costos, plazos y mantención, para todo el ciclo de vida de una obra."
+          }
+        },
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "3",
+            "titulo": "ventajas",
+            "subtitulo": "de trabajar con BIM",
+            "items": [
+              {
+                "titulo": "Menos errores",
+                "texto": "Detecta interferencias antes de construir."
+              },
+              {
+                "titulo": "Mejor coordinación",
+                "texto": "Todas las especialidades en un modelo."
+              },
+              {
+                "titulo": "Control de costos",
+                "texto": "Cubicaciones y plazos más precisos."
+              }
+            ]
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "En Chile",
+            "titulo": "Planbim impulsa BIM en el [[sector público]]",
+            "texto": "Es una iniciativa de Corfo para incorporar BIM en proyectos de edificación e infraestructura pública."
+          }
+        },
+        {
+          "plantilla": "cierre",
+          "datos": {
+            "cta": "Guarda este post"
+          }
+        }
+      ],
+      "caption": "🏢💻 BIM (Building Information Modeling) está cambiando la forma de diseñar y construir.\n\nEs un modelo digital que integra geometría 3D con información de materiales, costos, plazos y mantención. En Chile, Planbim (Corfo) impulsa su uso en proyectos públicos.\n\nDesliza 👉 ¿Ya trabajas con BIM? Cuéntanos con qué software.",
+      "hashtags": [
+        "#IngenieríaCivil",
+        "#Estructuras",
+        "#BIM",
+        "#Construcción"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-18-1830-1.jpg",
+        "img/2026-12-18-1830-2.jpg",
+        "img/2026-12-18-1830-3.jpg",
+        "img/2026-12-18-1830-4.jpg",
+        "img/2026-12-18-1830-5.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-2100",
+      "fecha": "2026-12-18",
+      "hora": "21:00",
+      "pilar": "interaccion",
+      "formato": "post",
+      "tema": "Realidad: Chile sísmico",
+      "slides": [
+        {
+          "plantilla": "mito",
+          "datos": {
+            "veredicto": "REALIDAD",
+            "afirmacion": "Chile es uno de los países más [[sísmicos]] del mundo",
+            "explicacion": "Por eso la ingeniería sísmica chilena es reconocida a nivel internacional."
+          }
+        }
+      ],
+      "caption": "✅ ¿Mito o realidad? Chile es uno de los países más sísmicos del planeta.\n\n¡REALIDAD! Estamos sobre el encuentro de las placas de Nazca y Sudamericana. Por eso nuestra ingeniería sísmica y nuestras normas de diseño son referentes a nivel mundial.\n\n¿Recuerdas dónde estabas en el último gran sismo? 👇",
+      "hashtags": [
+        "#IngenieríaSísmica",
+        "#IngenieríaCivil",
+        "#Tsunami",
+        "#Construcción",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-18-2100-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-19-0900",
+      "fecha": "2026-12-19",
+      "hora": "09:00",
+      "pilar": "comunidad",
+      "formato": "post",
+      "tema": "Día Nacional de la Ingeniería",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Así fue",
+            "titulo": "Una jornada técnica para el [[Día Nacional]] de la Ingeniería",
+            "texto": "En julio de 2025 el Zonal Coquimbo conmemoró la fecha con una jornada centrada en la minería regional."
+          }
+        }
+      ],
+      "caption": "🛠️ Recordamos la jornada técnica con la que el Consejo Zonal Coquimbo conmemoró el Día Nacional de la Ingeniería, en julio de 2025.\n\nUn espacio para conversar sobre los desafíos de la minería regional, con colegas de la industria y la academia.\n\n¿Quieres participar en la próxima? Síguenos para enterarte primero 🔔",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-19-0900-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-19-1300",
+      "fecha": "2026-12-19",
+      "hora": "13:00",
+      "pilar": "carrera",
+      "formato": "post",
+      "tema": "Postgrado",
+      "slides": [
+        {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Especializarte también es [[construir]] tu carrera",
+            "autor": "Colegio de Ingenieros",
+            "contexto": "Socios acceden a convenios en educación y postgrado"
+          }
+        }
+      ],
+      "caption": "🎓 Diplomado, magíster o certificación: especializarte abre nuevas puertas en ingeniería.\n\nAntes de elegir, piensa en el área donde quieres crecer y en la demanda de la región.\n\nY recuerda: como socio del Colegio accedes a convenios en educación y postgrado.\n\n¿Qué te gustaría estudiar? 👇",
+      "hashtags": [
+        "#RecienTitulados",
+        "#IngenieroChileno",
+        "#EmpleoIngeniería",
+        "#DesarrolloProfesional",
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-19-1300-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-19-1830",
+      "fecha": "2026-12-19",
+      "hora": "18:30",
+      "pilar": "region",
+      "formato": "carrusel",
+      "tema": "Astroturismo",
+      "slides": [
+        {
+          "plantilla": "portada",
+          "datos": {
+            "etiqueta": "Valle del Elqui y más",
+            "titulo": "Observatorios [[abiertos]] al público",
+            "bajada": "Astroturismo en la Región de Coquimbo",
+            "swipe": true
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Vicuña",
+            "titulo": "Observatorio [[Mamalluca]]",
+            "texto": "Uno de los observatorios turísticos más conocidos del Valle del Elqui."
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Andacollo",
+            "titulo": "Observatorio [[Collowara]]",
+            "texto": "Un observatorio turístico en Andacollo, ciudad de tradición minera."
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Detrás de todo",
+            "titulo": "Cielos protegidos por [[norma]]",
+            "texto": "Chile regula la contaminación lumínica para proteger la calidad del cielo nocturno del norte."
+          }
+        },
+        {
+          "plantilla": "cierre",
+          "datos": {
+            "cta": "Etiqueta a quien llevarías",
+            "titulo": "¿Ya tienes panorama para el verano?"
+          }
+        }
+      ],
+      "caption": "✨ Panorama de verano: mirar el cielo desde la Región de Coquimbo.\n\nObservatorios turísticos como Mamalluca en Vicuña o Collowara en Andacollo acercan la astronomía a todos. Y detrás hay ingeniería: desde los telescopios hasta las normas que protegen el cielo de la contaminación lumínica.\n\nDesliza 👉 y etiqueta a quien llevarías.",
+      "hashtags": [
+        "#Astronomía",
+        "#ValleDelElqui",
+        "#Vicuña",
+        "#Astroturismo",
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-19-1830-1.jpg",
+        "img/2026-12-19-1830-2.jpg",
+        "img/2026-12-19-1830-3.jpg",
+        "img/2026-12-19-1830-4.jpg",
+        "img/2026-12-19-1830-5.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-19-2100",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "pilar": "interaccion",
+      "formato": "post",
+      "tema": "Logro 2026",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Cierre de año",
+            "pregunta": "¿Cuál fue tu mayor [[logro]] profesional de 2026?",
+            "cta": "Compártelo en los comentarios 👇"
+          }
+        }
+      ],
+      "caption": "🏆 Se acaba el 2026 y queremos celebrar contigo.\n\n¿Cuál fue tu mayor logro profesional este año? Un proyecto, un título, un nuevo trabajo, una certificación...\n\nCuéntanos en los comentarios. ¡Las mejores respuestas las compartiremos en historias! 👇",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería",
+        "#RecienTitulados",
+        "#IngenieroChileno",
+        "#EmpleoIngeniería",
+        "#DesarrolloProfesional"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-19-2100-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-20-0900",
+      "fecha": "2026-12-20",
+      "hora": "09:00",
+      "pilar": "educativo",
+      "formato": "post",
+      "tema": "Qué es la ingeniería",
+      "slides": [
+        {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Ingeniería es usar la ciencia para resolver [[problemas reales]] de las personas",
+            "autor": "Ingeniería que construye país",
+            "contexto": "Colegio de Ingenieros de Chile · Consejo Zonal Coquimbo"
+          }
+        }
+      ],
+      "caption": "💡 ¿Qué es la ingeniería?\n\nEs aplicar la ciencia y la técnica para resolver problemas reales: llevar agua, energía, conectividad, vivienda y seguridad a las personas.\n\nEn la Región de Coquimbo lo vemos todos los días: en observatorios, embalses, minas y parques eólicos.\n\n¿Cómo la definirías tú? 👇",
+      "hashtags": [
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-20-0900-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-20-1300",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "pilar": "region",
+      "formato": "post",
+      "tema": "Cruz del Tercer Milenio",
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Coquimbo",
+            "titulo": "La Cruz del Tercer Milenio domina la [[bahía]]",
+            "texto": "Ubicada en el cerro El Vigía, es uno de los íconos de Coquimbo y cuenta con miradores en su interior."
+          }
+        }
+      ],
+      "caption": "✝️🏙️ Desde casi cualquier punto de la bahía se ve la Cruz del Tercer Milenio.\n\nUbicada en el cerro El Vigía, es uno de los íconos de Coquimbo y una estructura que combina diseño, cálculo estructural y turismo.\n\n¿Has subido a sus miradores? 👇",
+      "hashtags": [
+        "#RegiónDeCoquimbo",
+        "#Coquimbo",
+        "#LaSerena",
+        "#NorteChico",
+        "#IngenieríaCoquimbo",
+        "#ColegioDeIngenieros",
+        "#Ingeniería",
+        "#Chile"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-20-1300-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-20-1830",
+      "fecha": "2026-12-20",
+      "hora": "18:30",
+      "pilar": "beneficios",
+      "formato": "carrusel",
+      "tema": "Cómo colegiarte paso a paso",
+      "slides": [
+        {
+          "plantilla": "portada",
+          "datos": {
+            "etiqueta": "Guía rápida",
+            "titulo": "Cómo [[colegiarte]] paso a paso",
+            "bajada": "Toma menos tiempo del que crees",
+            "swipe": true
+          }
+        },
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "1",
+            "titulo": "revisa",
+            "subtitulo": "que tu título califique",
+            "items": [
+              {
+                "titulo": "Ingeniería Civil",
+                "texto": "De universidad o academia reconocida."
+              },
+              {
+                "titulo": "Ingeniería Comercial",
+                "texto": "También puede colegiarse."
+              },
+              {
+                "titulo": "Títulos reconocidos",
+                "texto": "Lista en ingenieros.cl."
+              }
+            ]
+          }
+        },
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "2",
+            "titulo": "prepara",
+            "subtitulo": "tus documentos",
+            "items": [
+              {
+                "titulo": "Certificado de título",
+                "texto": "Copia legible."
+              },
+              {
+                "titulo": "Cédula de identidad",
+                "texto": "Por ambos lados."
+              },
+              {
+                "titulo": "Si tu carrera no está",
+                "texto": "Malla, plan de estudios y CV."
+              }
+            ]
+          }
+        },
+        {
+          "plantilla": "dato",
+          "datos": {
+            "etiqueta": "Paso 3",
+            "titulo": "Postula en el [[formulario]] online",
+            "texto": "ingenieros.cl/formulario-postulacion-socio\nSi tienes menos de 30 años, tu cuota tiene 50% de descuento."
+          }
+        },
+        {
+          "plantilla": "cierre",
+          "datos": {
+            "cta": "Escríbenos: coquimbo@ingenieros.cl",
+            "titulo": "¿Dudas? Te ayudamos"
+          }
+        }
+      ],
+      "caption": "📝 ¿Quieres colegiarte y no sabes por dónde empezar? Te lo explicamos en 3 pasos:\n\n1️⃣ Revisa que tu título califique (Ingeniería Civil o Comercial).\n2️⃣ Prepara tu certificado de título y tu cédula.\n3️⃣ Postula en ingenieros.cl/formulario-postulacion-socio\n\n¿Dudas? Escríbenos a coquimbo@ingenieros.cl o visítanos en Av. Balmaceda 417, of. 35, La Serena.",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería",
+        "#RecienTitulados",
+        "#IngenieroChileno",
+        "#EmpleoIngeniería",
+        "#DesarrolloProfesional"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-20-1830-1.jpg",
+        "img/2026-12-20-1830-2.jpg",
+        "img/2026-12-20-1830-3.jpg",
+        "img/2026-12-20-1830-4.jpg",
+        "img/2026-12-20-1830-5.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-20-2100",
+      "fecha": "2026-12-20",
+      "hora": "21:00",
+      "pilar": "comunidad",
+      "formato": "post",
+      "tema": "Participa en el Zonal",
+      "slides": [
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "3",
+            "titulo": "formas",
+            "subtitulo": "de participar en tu Zonal",
+            "items": [
+              {
+                "titulo": "Síguenos y comparte",
+                "texto": "Así la ingeniería regional llega a más."
+              },
+              {
+                "titulo": "Propón una charla",
+                "texto": "coquimbo@ingenieros.cl"
+              },
+              {
+                "titulo": "Colégiate",
+                "texto": "Suma tu voz a la ingeniería regional."
+              }
+            ]
+          }
+        }
+      ],
+      "caption": "🤝 El Consejo Zonal Coquimbo lo construimos entre todos.\n\n1️⃣ Síguenos y comparte nuestras publicaciones.\n2️⃣ Propón una charla o un tema técnico: coquimbo@ingenieros.cl\n3️⃣ Colégiate y suma tu voz a la ingeniería de la región.\n\n¡Gracias por acompañarnos esta semana! 🙌",
+      "hashtags": [
+        "#ColegioDeIngenieros",
+        "#IngenierosChile",
+        "#Colégiate",
+        "#LaSerena",
+        "#Coquimbo",
+        "#RegiónDeCoquimbo",
+        "#Ingeniería"
+      ],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-20-2100-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-16-1800-h1",
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "pilar": "interaccion",
+      "formato": "historia",
+      "tema": "HISTORIA encuesta - ¿La conoces?",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Pregunta",
+            "pregunta": "¿Conoces tu vía de [[evacuación]] ante tsunami?",
+            "cta": "Revisa el post de hoy 🌊"
+          }
+        }
+      ],
+      "caption": "Sticker sugerido (encuesta): ¿La conoces? (Sí / Tengo que revisarla)",
+      "sticker": {
+        "tipo": "encuesta",
+        "texto": "¿La conoces?",
+        "opciones": [
+          "Sí",
+          "Tengo que revisarla"
+        ]
+      },
+      "hashtags": [],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-16-1800-h1-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-17-1800-h1",
+      "fecha": "2026-12-17",
+      "hora": "18:00",
+      "pilar": "interaccion",
+      "formato": "historia",
+      "tema": "HISTORIA pregunta - Tema de charla 2027",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Caja de preguntas",
+            "pregunta": "¿Qué [[charla técnica]] te gustaría en 2027?",
+            "cta": "Escríbenos 👇"
+          }
+        }
+      ],
+      "caption": "Sticker sugerido (pregunta): Tema de charla 2027",
+      "sticker": {
+        "tipo": "pregunta",
+        "texto": "Tema de charla 2027"
+      },
+      "hashtags": [],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-17-1800-h1-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-1800-h1",
+      "fecha": "2026-12-18",
+      "hora": "18:00",
+      "pilar": "interaccion",
+      "formato": "historia",
+      "tema": "HISTORIA encuesta - ¿Usas BIM?",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Encuesta",
+            "pregunta": "¿Trabajas con [[BIM]]?",
+            "cta": "Vota 👇"
+          }
+        }
+      ],
+      "caption": "Sticker sugerido (encuesta): ¿Usas BIM? (Sí / Quiero aprender)",
+      "sticker": {
+        "tipo": "encuesta",
+        "texto": "¿Usas BIM?",
+        "opciones": [
+          "Sí",
+          "Quiero aprender"
+        ]
+      },
+      "hashtags": [],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-18-1800-h1-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-19-1800-h1",
+      "fecha": "2026-12-19",
+      "hora": "18:00",
+      "pilar": "interaccion",
+      "formato": "historia",
+      "tema": "HISTORIA link - Colégiate",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Menores de 30",
+            "pregunta": "¿Sabías que tu cuota tiene [[50%]] de descuento?",
+            "cta": "Toca el link 👇"
+          }
+        }
+      ],
+      "caption": "Sticker sugerido (link): Colégiate → https://www.ingenieros.cl/hazte-socio/",
+      "sticker": {
+        "tipo": "link",
+        "texto": "Colégiate",
+        "url": "https://www.ingenieros.cl/hazte-socio/"
+      },
+      "hashtags": [],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-19-1800-h1-1.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-20-1800-h1",
+      "fecha": "2026-12-20",
+      "hora": "18:00",
+      "pilar": "interaccion",
+      "formato": "historia",
+      "tema": "HISTORIA encuesta - ¿Te sirvió?",
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Encuesta",
+            "pregunta": "¿Te sirvió el contenido de esta [[semana]]?",
+            "cta": "Vota 👇"
+          }
+        }
+      ],
+      "caption": "Sticker sugerido (encuesta): ¿Te sirvió? (¡Sí! 🙌 / Quiero más de…)",
+      "sticker": {
+        "tipo": "encuesta",
+        "texto": "¿Te sirvió?",
+        "opciones": [
+          "¡Sí! 🙌",
+          "Quiero más de…"
+        ]
+      },
+      "hashtags": [],
+      "estado": "borrador",
+      "primerComentario": null,
+      "imagenes": [
+        "img/2026-12-20-1800-h1-1.jpg"
+      ]
+    }
+  ],
+  "nota": "Contenido del 16 al 20 de diciembre guardado como reserva por decisión del usuario (2026-12-08). Para usarlo, mover posts a plan.json."
+}

@@ -1,0 +1,297 @@
+{
+  "semana": "muestras",
+  "estado": "borrador",
+  "posts": [
+    {
+      "id": "m-portada",
+      "fecha": "2026-12-20",
+      "hora": "09:00",
+      "pilar": "interaccion",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "portada",
+          "datos": {
+            "etiqueta": "Región de Coquimbo",
+            "titulo": "¿Cuánto sabes de la [[ingeniería]] de tu región?",
+            "bajada": "5 obras que cambiaron Coquimbo",
+            "swipe": true
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-portada-1.jpg"
+      ]
+    },
+    {
+      "id": "m-mito",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "pilar": "interaccion",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "mito",
+          "datos": {
+            "veredicto": "REALIDAD",
+            "afirmacion": "El Colegio de Ingenieros existe desde [[1958]]",
+            "explicacion": "Más de 65 años promoviendo la excelencia y la ética en la ingeniería chilena."
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-mito-1.jpg"
+      ]
+    },
+    {
+      "id": "m-dato",
+      "fecha": "2026-12-20",
+      "hora": "19:30",
+      "pilar": "region",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "dato",
+          "datos": {
+            "titulo": "La región de Coquimbo es una de las [[capitales]] de la astronomía mundial",
+            "texto": "Sus cielos limpios y secos albergan observatorios como Tololo, La Silla y Rubin.",
+            "nota": "Ingeniería de precisión hecha en la región."
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-dato-1.jpg"
+      ]
+    },
+    {
+      "id": "m-lista",
+      "fecha": "2026-12-20",
+      "hora": "09:00",
+      "pilar": "beneficios",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "lista",
+          "datos": {
+            "numero": "3",
+            "titulo": "razones",
+            "subtitulo": "para colegiarte",
+            "items": [
+              {
+                "titulo": "Red profesional",
+                "texto": "Conecta con ingenieros de toda la región."
+              },
+              {
+                "titulo": "Charlas gratuitas",
+                "texto": "Seminarios técnicos y eventos para socios."
+              },
+              {
+                "titulo": "Convenios",
+                "texto": "Descuentos en postgrados, automotoras y más."
+              }
+            ]
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-lista-1.jpg"
+      ]
+    },
+    {
+      "id": "m-cifra",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "pilar": "beneficios",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "cifra",
+          "datos": {
+            "etiqueta": "Menores de 30",
+            "cifra": "50%",
+            "titulo": "de descuento en\ntu cuota social",
+            "detalle": "Colégiate en ingenieros.cl",
+            "letraChica": "Beneficio para socios menores de 30 años."
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-cifra-1.jpg"
+      ]
+    },
+    {
+      "id": "m-evento",
+      "fecha": "2026-12-20",
+      "hora": "19:30",
+      "pilar": "comunidad",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "evento",
+          "datos": {
+            "antetitulo": "Ciclo de charlas",
+            "titulo": "Ingeniería aplicada en el norte de Chile",
+            "descripcion": "Una mirada a las innovaciones de la minería regional.",
+            "fecha": "Jueves 26 de noviembre",
+            "hora": "19:30 – 20:30 h",
+            "modalidad": "Online vía Zoom",
+            "expositores": [
+              {
+                "nombre": "Expositor Uno",
+                "cargo": "Ingeniero Civil"
+              },
+              {
+                "nombre": "Raúl Vergara",
+                "cargo": "Presidente Zonal Coquimbo"
+              }
+            ]
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-evento-1.jpg"
+      ]
+    },
+    {
+      "id": "m-cita",
+      "fecha": "2026-12-20",
+      "hora": "09:00",
+      "pilar": "educativo",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "La ingeniería es el arte de [[hacer posible]] lo necesario.",
+            "autor": "Colegio de Ingenieros",
+            "contexto": "Ingeniería que construye país"
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-cita-1.jpg"
+      ]
+    },
+    {
+      "id": "m-pregunta",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "pilar": "interaccion",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "pregunta": "¿En qué año fue el terremoto de [[Illapel]] de magnitud 8,3?",
+            "opciones": [
+              "2010",
+              "2015",
+              "2019"
+            ]
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-pregunta-1.jpg"
+      ]
+    },
+    {
+      "id": "m-cierre",
+      "fecha": "2026-12-20",
+      "hora": "19:30",
+      "pilar": "interaccion",
+      "formato": "post",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "cierre",
+          "datos": {
+            "cta": "Colégiate en ingenieros.cl"
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-cierre-1.jpg"
+      ]
+    },
+    {
+      "id": "m-historia",
+      "fecha": "2026-12-20",
+      "hora": "19:30",
+      "pilar": "interaccion",
+      "formato": "historia",
+      "estado": "borrador",
+      "caption": "Prueba de validación (no se publica).",
+      "hashtags": [
+        "#Coquimbo",
+        "#IngenieríaCoquimbo"
+      ],
+      "slides": [
+        {
+          "plantilla": "pregunta",
+          "datos": {
+            "etiqueta": "Encuesta",
+            "pregunta": "¿Qué especialidad estudiaste?",
+            "cta": "Responde en la encuesta 👇"
+          }
+        }
+      ],
+      "imagenes": [
+        "img/m-historia-1.jpg"
+      ]
+    }
+  ]
+}

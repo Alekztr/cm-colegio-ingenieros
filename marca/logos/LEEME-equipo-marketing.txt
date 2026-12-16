@@ -1,0 +1,28 @@
+COLEGIO DE INGENIEROS DE CHILE - LOGOS, PORTADAS Y PERFILES PARA REDES
+Propuesta del equipo de Marketing (consultoría, ramo de Administración UCN)
+
+LOGO_OFICIAL (redibujado en vector a partir del signo entregado)
+- CdI_signo_color_transparente / CdI_signo_negativo_transparente (1000 x 1000 px)
+- CdI_logo_completo_color (fondo blanco) / CdI_logo_completo_negativo (fondo azul)
+
+FACEBOOK (1640 x 624 px, doble resolución de 820 x 312)
+- FB_portada_institucional: mensaje de marca con el signo.
+- FB_portada_colegiate: campaña de captación del Consejo Zonal Coquimbo.
+
+LINKEDIN
+- LI_empresa_* (2256 x 382 px, doble de 1128 x 191): portada de la página del Colegio.
+- LI_perfil_personal_colegiado (1584 x 396 px): portada para perfiles de socios y directivos.
+
+LOGOS_PERFIL (1080 x 1080 px)
+- perfil_fondo_azul: signo sobre fondo azul (recomendada para redes).
+- perfil_fondo_blanco: signo + nombre.  perfil_signo_blanco: solo el signo.
+- marco_campana_colegiado (+ versión TRANSPARENTE para poner sobre la foto del socio).
+
+EDITABLES_SVG: todas las piezas editables (Illustrator, Inkscape, Figma).
+
+PALETA
+Gris del signo #BFBFBF · Rojo del signo #FE0002 · Azul marino #0A2342 · Azul #123A66 · Celeste #9CC3EA
+Tipografías: Inter Display / Inter (piezas), Liberation Serif Bold (nombre del logo, similar a Times).
+
+NOTA: los valores y descuentos salen de la guía del Colegio (aproximados);
+confirmarlos con el Consejo Zonal antes de publicar.
